@@ -1,0 +1,43 @@
+# Python environments
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+
+# Development caches
+.ipynb_checkpoints/
+.pytest_cache/
+.coverage
+htmlcov/
+.vscode/
+
+# Local configuration
+.env
+.env.*
+
+# Original and processed datasets
+data/raw/
+data/processed/
+data/metadata/
+
+# GIS databases
+*.gpkg
+*.gpkg-wal
+*.gpkg-shm
+
+# Binary files and archives
+*.sgy
+*.segy
+*.h5
+*.hdf5
+*.npz
+*.npy
+*.zip
+*.rar
+
+# Unreviewed generated outputs
+outputs/
+
+# Operating system files
+.DS_Store
+Thumbs.db

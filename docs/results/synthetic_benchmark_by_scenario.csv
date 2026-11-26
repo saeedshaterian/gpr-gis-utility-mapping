@@ -1,0 +1,13 @@
+scenario,noise_std,cases,supported,support_rate_pct
+horizontal,0.02,48,0,0.0
+horizontal,0.1,48,0,0.0
+horizontal,0.25,48,0,0.0
+hyperbola,0.02,48,39,81.25
+hyperbola,0.1,48,48,100.0
+hyperbola,0.25,48,48,100.0
+mixed,0.02,48,39,81.25
+mixed,0.1,48,48,100.0
+mixed,0.25,48,48,100.0
+noise_only,0.02,48,0,0.0
+noise_only,0.1,48,0,0.0
+noise_only,0.25,48,0,0.0

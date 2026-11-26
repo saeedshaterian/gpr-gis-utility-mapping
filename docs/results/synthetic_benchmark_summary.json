@@ -1,0 +1,45 @@
+{
+    "total_cases": 576,
+    "positive_cases": 288,
+    "negative_cases": 288,
+    "true_positive": 270,
+    "true_negative": 288,
+    "false_positive": 0,
+    "false_negative": 18,
+    "sensitivity": 0.9375,
+    "specificity": 1.0,
+    "precision": 1.0,
+    "accuracy": 0.96875,
+    "false_positive_rate": 0.0,
+    "depth_error_m": {
+        "count": 270,
+        "mae": 0.04115724074074075,
+        "rmse": 0.05837887628576702,
+        "bias": -0.003449129629629635
+    },
+    "velocity_error_m_ns": {
+        "count": 270,
+        "mae": 0.003575066092651232,
+        "rmse": 0.005105363388753172,
+        "bias": -0.0001524187264113789
+    },
+    "apex_position_error_m": {
+        "count": 270,
+        "mae": 0.045037037037037056,
+        "rmse": 0.07004760286167307,
+        "bias": -0.045037037037037056
+    },
+    "apex_time_error_ns": {
+        "count": 270,
+        "mae": 0.34219471838723137,
+        "rmse": 0.47611549582579854,
+        "bias": -0.06475302532840187
+    },
+    "benchmark_type": "Candidate-conditioned synthetic assessment",
+    "forward_model": "Analytical point-diffractor response",
+    "candidate_location_supplied": true,
+    "end_to_end_detector_validated": false,
+    "full_wave_simulation": false,
+    "field_ground_truth_validated": false,
+    "synthetic_benchmark_completed": true
+}

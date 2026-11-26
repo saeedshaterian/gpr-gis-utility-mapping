@@ -1,0 +1,13 @@
+numpy
+pandas
+scipy
+matplotlib
+segyio
+geopandas
+shapely
+pyproj
+pyogrio
+scikit-learn
+h5py
+pytest
+jupyterlab
