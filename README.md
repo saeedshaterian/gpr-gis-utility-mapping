@@ -567,3 +567,71 @@ Research interests: subsurface characterization, applied geophysics, numerical m
 The original GPR dataset and associated research are acknowledged through the dataset DOI and publication referenced above.
 
 This repository represents an independent research and software development project and does not imply institutional affiliation with the original dataset providers.
+
+## Cross-Site Workflow Transferability Assessment
+
+The published v0.2.0 framework (commit f342758) was evaluated
+on an additional survey site (Site 04) in an isolated Git
+worktree, preserving the original Site 07 results.
+
+The assessment retained the existing processing workflow
+and QA/QC rule version 1.0.0.
+
+### Comparative results
+
+| Metric | Site 07 | Site 04 | Combined |
+|---|---:|---:|---:|
+| Survey activities | 4 | 8 | 12 |
+| GPR profiles | 29 | 28 | 57 |
+| Traces | 5491 | 5284 | 10775 |
+| Amplitude samples | 2811392 | 2705408 | 5516800 |
+| Nominal survey length (m) | 109.24 | 105.12 | 214.36 |
+| QA/QC checks | 812 | 784 | 1596 |
+| PASS | 599 | 567 | 1166 |
+| WARNING | 68 | 77 | 145 |
+| FAIL | 0 | 0 | 0 |
+| UNKNOWN | 145 | 140 | 285 |
+| Quality-aware GIS layers | 8 | 16 | 24 |
+| Spatial features | 5520 | 5312 | 10832 |
+
+### Cross-site quality differences
+
+Signal-quality warnings affected 10 of 29 profiles
+(34.48%) at Site 07 and 21 of 28 profiles (75.00%)
+at Site 04.
+
+Zero-displacement coordinate steps accounted for
+63.46% and 77.80% of consecutive within-profile
+coordinate transitions, respectively.
+
+Numerical-limit amplitude samples increased from
+349 at Site 07 to 512 at Site 04. These observations
+indicate potential saturation rather than confirmed clipping.
+
+All 57 profiles passed the implemented provenance,
+structural integrity and integration assessments.
+
+### Engineering interpretation
+
+The results provide evidence of workflow transferability
+across two survey sites within the same dataset collection.
+
+The framework identified differences in signal quality
+and spatial sampling while preserving explicit uncertainty
+classifications.
+
+Absolute spatial referencing and quantitative depth
+estimation remain unverified at both sites.
+
+The assessment does not establish transferability across
+different acquisition hardware, independent field detection
+accuracy, or operational compliance with certified standards.
+
+### Site 04 results
+
+- [QA/QC summary](docs/results/site04/fieldwork_qa_summary.json)
+- [GIS integration summary](docs/results/site04/gis_integration_summary.json)
+- [Quality-aware GIS summary](docs/results/site04/quality_aware_gis_summary.json)
+- [Profile-level QA results](docs/results/site04/fieldwork_qa_profile_results.csv)
+- [Issue register](docs/results/site04/fieldwork_qa_issue_register.csv)
+- [Metadata standardization](docs/results/site04/radarmap_metadata_summary.json)

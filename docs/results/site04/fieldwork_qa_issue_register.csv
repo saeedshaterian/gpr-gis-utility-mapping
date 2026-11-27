@@ -1,0 +1,218 @@
+location_id,profile_id,source_file,rule_id,dimension,status,observed,criterion,rule_version
+04.1,Path1,data/raw/04/04/04.1/Radargrams/Path1.sgy,META01,metadata,WARNING,[97],Binary interval: 98 ps,1.0.0
+04.1,Path1,data/raw/04/04/04.1/Radargrams/Path1.sgy,SIG02,signal,WARNING,2,Numerical-limit samples indicate potential saturation,1.0.0
+04.1,Path1,data/raw/04/04/04.1/Radargrams/Path1.sgy,DEP01,depth,UNKNOWN,False,Time-zero correction verified,1.0.0
+04.1,Path1,data/raw/04/04/04.1/Radargrams/Path1.sgy,DEP02,depth,UNKNOWN,No independent velocity calibration record,Propagation velocity independently calibrated,1.0.0
+04.1,Path1,data/raw/04/04/04.1/Radargrams/Path1.sgy,DEP03,depth,UNKNOWN,No verified antenna-height correction,Antenna-height effect documented,1.0.0
+04.1,Path1,data/raw/04/04/04.1/Radargrams/Path1.sgy,SPA01,relative_geometry,WARNING,72.0,Repeated coordinates require interpretation,1.0.0
+04.1,Path1,data/raw/04/04/04.1/Radargrams/Path1.sgy,SPA03,absolute_geometry,UNKNOWN,False,absolute_crs_verified must be verified,1.0.0
+04.1,Path1,data/raw/04/04/04.1/Radargrams/Path1.sgy,SPA04,absolute_geometry,UNKNOWN,False,metric_scale_verified must be verified,1.0.0
+04.1,Path2,data/raw/04/04/04.1/Radargrams/Path2.sgy,META01,metadata,WARNING,[97],Binary interval: 98 ps,1.0.0
+04.1,Path2,data/raw/04/04/04.1/Radargrams/Path2.sgy,DEP01,depth,UNKNOWN,False,Time-zero correction verified,1.0.0
+04.1,Path2,data/raw/04/04/04.1/Radargrams/Path2.sgy,DEP02,depth,UNKNOWN,No independent velocity calibration record,Propagation velocity independently calibrated,1.0.0
+04.1,Path2,data/raw/04/04/04.1/Radargrams/Path2.sgy,DEP03,depth,UNKNOWN,No verified antenna-height correction,Antenna-height effect documented,1.0.0
+04.1,Path2,data/raw/04/04/04.1/Radargrams/Path2.sgy,SPA01,relative_geometry,WARNING,73.37662337662337,Repeated coordinates require interpretation,1.0.0
+04.1,Path2,data/raw/04/04/04.1/Radargrams/Path2.sgy,SPA03,absolute_geometry,UNKNOWN,False,absolute_crs_verified must be verified,1.0.0
+04.1,Path2,data/raw/04/04/04.1/Radargrams/Path2.sgy,SPA04,absolute_geometry,UNKNOWN,False,metric_scale_verified must be verified,1.0.0
+04.1,Path3,data/raw/04/04/04.1/Radargrams/Path3.sgy,META01,metadata,WARNING,[97],Binary interval: 98 ps,1.0.0
+04.1,Path3,data/raw/04/04/04.1/Radargrams/Path3.sgy,SIG02,signal,WARNING,2,Numerical-limit samples indicate potential saturation,1.0.0
+04.1,Path3,data/raw/04/04/04.1/Radargrams/Path3.sgy,DEP01,depth,UNKNOWN,False,Time-zero correction verified,1.0.0
+04.1,Path3,data/raw/04/04/04.1/Radargrams/Path3.sgy,DEP02,depth,UNKNOWN,No independent velocity calibration record,Propagation velocity independently calibrated,1.0.0
+04.1,Path3,data/raw/04/04/04.1/Radargrams/Path3.sgy,DEP03,depth,UNKNOWN,No verified antenna-height correction,Antenna-height effect documented,1.0.0
+04.1,Path3,data/raw/04/04/04.1/Radargrams/Path3.sgy,SPA01,relative_geometry,WARNING,74.19354838709677,Repeated coordinates require interpretation,1.0.0
+04.1,Path3,data/raw/04/04/04.1/Radargrams/Path3.sgy,SPA03,absolute_geometry,UNKNOWN,False,absolute_crs_verified must be verified,1.0.0
+04.1,Path3,data/raw/04/04/04.1/Radargrams/Path3.sgy,SPA04,absolute_geometry,UNKNOWN,False,metric_scale_verified must be verified,1.0.0
+04.2,Path1,data/raw/04/04/04.2/Radargrams/Path1.sgy,META01,metadata,WARNING,[97],Binary interval: 98 ps,1.0.0
+04.2,Path1,data/raw/04/04/04.2/Radargrams/Path1.sgy,DEP01,depth,UNKNOWN,False,Time-zero correction verified,1.0.0
+04.2,Path1,data/raw/04/04/04.2/Radargrams/Path1.sgy,DEP02,depth,UNKNOWN,No independent velocity calibration record,Propagation velocity independently calibrated,1.0.0
+04.2,Path1,data/raw/04/04/04.2/Radargrams/Path1.sgy,DEP03,depth,UNKNOWN,No verified antenna-height correction,Antenna-height effect documented,1.0.0
+04.2,Path1,data/raw/04/04/04.2/Radargrams/Path1.sgy,SPA01,relative_geometry,WARNING,73.20261437908496,Repeated coordinates require interpretation,1.0.0
+04.2,Path1,data/raw/04/04/04.2/Radargrams/Path1.sgy,SPA03,absolute_geometry,UNKNOWN,False,absolute_crs_verified must be verified,1.0.0
+04.2,Path1,data/raw/04/04/04.2/Radargrams/Path1.sgy,SPA04,absolute_geometry,UNKNOWN,False,metric_scale_verified must be verified,1.0.0
+04.2,Path2,data/raw/04/04/04.2/Radargrams/Path2.sgy,META01,metadata,WARNING,[97],Binary interval: 98 ps,1.0.0
+04.2,Path2,data/raw/04/04/04.2/Radargrams/Path2.sgy,DEP01,depth,UNKNOWN,False,Time-zero correction verified,1.0.0
+04.2,Path2,data/raw/04/04/04.2/Radargrams/Path2.sgy,DEP02,depth,UNKNOWN,No independent velocity calibration record,Propagation velocity independently calibrated,1.0.0
+04.2,Path2,data/raw/04/04/04.2/Radargrams/Path2.sgy,DEP03,depth,UNKNOWN,No verified antenna-height correction,Antenna-height effect documented,1.0.0
+04.2,Path2,data/raw/04/04/04.2/Radargrams/Path2.sgy,SPA01,relative_geometry,WARNING,72.51908396946565,Repeated coordinates require interpretation,1.0.0
+04.2,Path2,data/raw/04/04/04.2/Radargrams/Path2.sgy,SPA03,absolute_geometry,UNKNOWN,False,absolute_crs_verified must be verified,1.0.0
+04.2,Path2,data/raw/04/04/04.2/Radargrams/Path2.sgy,SPA04,absolute_geometry,UNKNOWN,False,metric_scale_verified must be verified,1.0.0
+04.2,Path3,data/raw/04/04/04.2/Radargrams/Path3.sgy,META01,metadata,WARNING,[97],Binary interval: 98 ps,1.0.0
+04.2,Path3,data/raw/04/04/04.2/Radargrams/Path3.sgy,SIG02,signal,WARNING,9,Numerical-limit samples indicate potential saturation,1.0.0
+04.2,Path3,data/raw/04/04/04.2/Radargrams/Path3.sgy,DEP01,depth,UNKNOWN,False,Time-zero correction verified,1.0.0
+04.2,Path3,data/raw/04/04/04.2/Radargrams/Path3.sgy,DEP02,depth,UNKNOWN,No independent velocity calibration record,Propagation velocity independently calibrated,1.0.0
+04.2,Path3,data/raw/04/04/04.2/Radargrams/Path3.sgy,DEP03,depth,UNKNOWN,No verified antenna-height correction,Antenna-height effect documented,1.0.0
+04.2,Path3,data/raw/04/04/04.2/Radargrams/Path3.sgy,SPA01,relative_geometry,WARNING,71.71052631578948,Repeated coordinates require interpretation,1.0.0
+04.2,Path3,data/raw/04/04/04.2/Radargrams/Path3.sgy,SPA03,absolute_geometry,UNKNOWN,False,absolute_crs_verified must be verified,1.0.0
+04.2,Path3,data/raw/04/04/04.2/Radargrams/Path3.sgy,SPA04,absolute_geometry,UNKNOWN,False,metric_scale_verified must be verified,1.0.0
+04.3,Path1,data/raw/04/04/04.3/Radargrams/Path1.sgy,META01,metadata,WARNING,[97],Binary interval: 98 ps,1.0.0
+04.3,Path1,data/raw/04/04/04.3/Radargrams/Path1.sgy,SIG02,signal,WARNING,38,Numerical-limit samples indicate potential saturation,1.0.0
+04.3,Path1,data/raw/04/04/04.3/Radargrams/Path1.sgy,DEP01,depth,UNKNOWN,False,Time-zero correction verified,1.0.0
+04.3,Path1,data/raw/04/04/04.3/Radargrams/Path1.sgy,DEP02,depth,UNKNOWN,No independent velocity calibration record,Propagation velocity independently calibrated,1.0.0
+04.3,Path1,data/raw/04/04/04.3/Radargrams/Path1.sgy,DEP03,depth,UNKNOWN,No verified antenna-height correction,Antenna-height effect documented,1.0.0
+04.3,Path1,data/raw/04/04/04.3/Radargrams/Path1.sgy,SPA01,relative_geometry,WARNING,87.20930232558139,Repeated coordinates require interpretation,1.0.0
+04.3,Path1,data/raw/04/04/04.3/Radargrams/Path1.sgy,SPA03,absolute_geometry,UNKNOWN,False,absolute_crs_verified must be verified,1.0.0
+04.3,Path1,data/raw/04/04/04.3/Radargrams/Path1.sgy,SPA04,absolute_geometry,UNKNOWN,False,metric_scale_verified must be verified,1.0.0
+04.3,Path2,data/raw/04/04/04.3/Radargrams/Path2.sgy,META01,metadata,WARNING,[97],Binary interval: 98 ps,1.0.0
+04.3,Path2,data/raw/04/04/04.3/Radargrams/Path2.sgy,SIG02,signal,WARNING,42,Numerical-limit samples indicate potential saturation,1.0.0
+04.3,Path2,data/raw/04/04/04.3/Radargrams/Path2.sgy,DEP01,depth,UNKNOWN,False,Time-zero correction verified,1.0.0
+04.3,Path2,data/raw/04/04/04.3/Radargrams/Path2.sgy,DEP02,depth,UNKNOWN,No independent velocity calibration record,Propagation velocity independently calibrated,1.0.0
+04.3,Path2,data/raw/04/04/04.3/Radargrams/Path2.sgy,DEP03,depth,UNKNOWN,No verified antenna-height correction,Antenna-height effect documented,1.0.0
+04.3,Path2,data/raw/04/04/04.3/Radargrams/Path2.sgy,SPA01,relative_geometry,WARNING,86.44067796610169,Repeated coordinates require interpretation,1.0.0
+04.3,Path2,data/raw/04/04/04.3/Radargrams/Path2.sgy,SPA03,absolute_geometry,UNKNOWN,False,absolute_crs_verified must be verified,1.0.0
+04.3,Path2,data/raw/04/04/04.3/Radargrams/Path2.sgy,SPA04,absolute_geometry,UNKNOWN,False,metric_scale_verified must be verified,1.0.0
+04.3,Path3,data/raw/04/04/04.3/Radargrams/Path3.sgy,META01,metadata,WARNING,[97],Binary interval: 98 ps,1.0.0
+04.3,Path3,data/raw/04/04/04.3/Radargrams/Path3.sgy,SIG02,signal,WARNING,9,Numerical-limit samples indicate potential saturation,1.0.0
+04.3,Path3,data/raw/04/04/04.3/Radargrams/Path3.sgy,DEP01,depth,UNKNOWN,False,Time-zero correction verified,1.0.0
+04.3,Path3,data/raw/04/04/04.3/Radargrams/Path3.sgy,DEP02,depth,UNKNOWN,No independent velocity calibration record,Propagation velocity independently calibrated,1.0.0
+04.3,Path3,data/raw/04/04/04.3/Radargrams/Path3.sgy,DEP03,depth,UNKNOWN,No verified antenna-height correction,Antenna-height effect documented,1.0.0
+04.3,Path3,data/raw/04/04/04.3/Radargrams/Path3.sgy,SPA01,relative_geometry,WARNING,86.3905325443787,Repeated coordinates require interpretation,1.0.0
+04.3,Path3,data/raw/04/04/04.3/Radargrams/Path3.sgy,SPA03,absolute_geometry,UNKNOWN,False,absolute_crs_verified must be verified,1.0.0
+04.3,Path3,data/raw/04/04/04.3/Radargrams/Path3.sgy,SPA04,absolute_geometry,UNKNOWN,False,metric_scale_verified must be verified,1.0.0
+04.4,Path1,data/raw/04/04/04.4/Radargrams/Path1.sgy,META01,metadata,WARNING,[97],Binary interval: 98 ps,1.0.0
+04.4,Path1,data/raw/04/04/04.4/Radargrams/Path1.sgy,SIG02,signal,WARNING,6,Numerical-limit samples indicate potential saturation,1.0.0
+04.4,Path1,data/raw/04/04/04.4/Radargrams/Path1.sgy,DEP01,depth,UNKNOWN,False,Time-zero correction verified,1.0.0
+04.4,Path1,data/raw/04/04/04.4/Radargrams/Path1.sgy,DEP02,depth,UNKNOWN,No independent velocity calibration record,Propagation velocity independently calibrated,1.0.0
+04.4,Path1,data/raw/04/04/04.4/Radargrams/Path1.sgy,DEP03,depth,UNKNOWN,No verified antenna-height correction,Antenna-height effect documented,1.0.0
+04.4,Path1,data/raw/04/04/04.4/Radargrams/Path1.sgy,SPA01,relative_geometry,WARNING,88.96103896103897,Repeated coordinates require interpretation,1.0.0
+04.4,Path1,data/raw/04/04/04.4/Radargrams/Path1.sgy,SPA03,absolute_geometry,UNKNOWN,False,absolute_crs_verified must be verified,1.0.0
+04.4,Path1,data/raw/04/04/04.4/Radargrams/Path1.sgy,SPA04,absolute_geometry,UNKNOWN,False,metric_scale_verified must be verified,1.0.0
+04.4,Path2,data/raw/04/04/04.4/Radargrams/Path2.sgy,META01,metadata,WARNING,[97],Binary interval: 98 ps,1.0.0
+04.4,Path2,data/raw/04/04/04.4/Radargrams/Path2.sgy,SIG02,signal,WARNING,9,Numerical-limit samples indicate potential saturation,1.0.0
+04.4,Path2,data/raw/04/04/04.4/Radargrams/Path2.sgy,DEP01,depth,UNKNOWN,False,Time-zero correction verified,1.0.0
+04.4,Path2,data/raw/04/04/04.4/Radargrams/Path2.sgy,DEP02,depth,UNKNOWN,No independent velocity calibration record,Propagation velocity independently calibrated,1.0.0
+04.4,Path2,data/raw/04/04/04.4/Radargrams/Path2.sgy,DEP03,depth,UNKNOWN,No verified antenna-height correction,Antenna-height effect documented,1.0.0
+04.4,Path2,data/raw/04/04/04.4/Radargrams/Path2.sgy,SPA01,relative_geometry,WARNING,86.36363636363636,Repeated coordinates require interpretation,1.0.0
+04.4,Path2,data/raw/04/04/04.4/Radargrams/Path2.sgy,SPA03,absolute_geometry,UNKNOWN,False,absolute_crs_verified must be verified,1.0.0
+04.4,Path2,data/raw/04/04/04.4/Radargrams/Path2.sgy,SPA04,absolute_geometry,UNKNOWN,False,metric_scale_verified must be verified,1.0.0
+04.4,Path3,data/raw/04/04/04.4/Radargrams/Path3.sgy,META01,metadata,WARNING,[97],Binary interval: 98 ps,1.0.0
+04.4,Path3,data/raw/04/04/04.4/Radargrams/Path3.sgy,SIG02,signal,WARNING,1,Numerical-limit samples indicate potential saturation,1.0.0
+04.4,Path3,data/raw/04/04/04.4/Radargrams/Path3.sgy,DEP01,depth,UNKNOWN,False,Time-zero correction verified,1.0.0
+04.4,Path3,data/raw/04/04/04.4/Radargrams/Path3.sgy,DEP02,depth,UNKNOWN,No independent velocity calibration record,Propagation velocity independently calibrated,1.0.0
+04.4,Path3,data/raw/04/04/04.4/Radargrams/Path3.sgy,DEP03,depth,UNKNOWN,No verified antenna-height correction,Antenna-height effect documented,1.0.0
+04.4,Path3,data/raw/04/04/04.4/Radargrams/Path3.sgy,SPA01,relative_geometry,WARNING,87.5,Repeated coordinates require interpretation,1.0.0
+04.4,Path3,data/raw/04/04/04.4/Radargrams/Path3.sgy,SPA03,absolute_geometry,UNKNOWN,False,absolute_crs_verified must be verified,1.0.0
+04.4,Path3,data/raw/04/04/04.4/Radargrams/Path3.sgy,SPA04,absolute_geometry,UNKNOWN,False,metric_scale_verified must be verified,1.0.0
+04.5,Path1,data/raw/04/04/04.5/Radargrams/Path1.sgy,META01,metadata,WARNING,[97],Binary interval: 98 ps,1.0.0
+04.5,Path1,data/raw/04/04/04.5/Radargrams/Path1.sgy,SIG02,signal,WARNING,40,Numerical-limit samples indicate potential saturation,1.0.0
+04.5,Path1,data/raw/04/04/04.5/Radargrams/Path1.sgy,DEP01,depth,UNKNOWN,False,Time-zero correction verified,1.0.0
+04.5,Path1,data/raw/04/04/04.5/Radargrams/Path1.sgy,DEP02,depth,UNKNOWN,No independent velocity calibration record,Propagation velocity independently calibrated,1.0.0
+04.5,Path1,data/raw/04/04/04.5/Radargrams/Path1.sgy,DEP03,depth,UNKNOWN,No verified antenna-height correction,Antenna-height effect documented,1.0.0
+04.5,Path1,data/raw/04/04/04.5/Radargrams/Path1.sgy,SPA01,relative_geometry,WARNING,87.86407766990291,Repeated coordinates require interpretation,1.0.0
+04.5,Path1,data/raw/04/04/04.5/Radargrams/Path1.sgy,SPA03,absolute_geometry,UNKNOWN,False,absolute_crs_verified must be verified,1.0.0
+04.5,Path1,data/raw/04/04/04.5/Radargrams/Path1.sgy,SPA04,absolute_geometry,UNKNOWN,False,metric_scale_verified must be verified,1.0.0
+04.5,Path2,data/raw/04/04/04.5/Radargrams/Path2.sgy,META01,metadata,WARNING,[97],Binary interval: 98 ps,1.0.0
+04.5,Path2,data/raw/04/04/04.5/Radargrams/Path2.sgy,SIG02,signal,WARNING,20,Numerical-limit samples indicate potential saturation,1.0.0
+04.5,Path2,data/raw/04/04/04.5/Radargrams/Path2.sgy,DEP01,depth,UNKNOWN,False,Time-zero correction verified,1.0.0
+04.5,Path2,data/raw/04/04/04.5/Radargrams/Path2.sgy,DEP02,depth,UNKNOWN,No independent velocity calibration record,Propagation velocity independently calibrated,1.0.0
+04.5,Path2,data/raw/04/04/04.5/Radargrams/Path2.sgy,DEP03,depth,UNKNOWN,No verified antenna-height correction,Antenna-height effect documented,1.0.0
+04.5,Path2,data/raw/04/04/04.5/Radargrams/Path2.sgy,SPA01,relative_geometry,WARNING,89.0,Repeated coordinates require interpretation,1.0.0
+04.5,Path2,data/raw/04/04/04.5/Radargrams/Path2.sgy,SPA03,absolute_geometry,UNKNOWN,False,absolute_crs_verified must be verified,1.0.0
+04.5,Path2,data/raw/04/04/04.5/Radargrams/Path2.sgy,SPA04,absolute_geometry,UNKNOWN,False,metric_scale_verified must be verified,1.0.0
+04.5,Path3,data/raw/04/04/04.5/Radargrams/Path3.sgy,META01,metadata,WARNING,[97],Binary interval: 98 ps,1.0.0
+04.5,Path3,data/raw/04/04/04.5/Radargrams/Path3.sgy,DEP01,depth,UNKNOWN,False,Time-zero correction verified,1.0.0
+04.5,Path3,data/raw/04/04/04.5/Radargrams/Path3.sgy,DEP02,depth,UNKNOWN,No independent velocity calibration record,Propagation velocity independently calibrated,1.0.0
+04.5,Path3,data/raw/04/04/04.5/Radargrams/Path3.sgy,DEP03,depth,UNKNOWN,No verified antenna-height correction,Antenna-height effect documented,1.0.0
+04.5,Path3,data/raw/04/04/04.5/Radargrams/Path3.sgy,SPA01,relative_geometry,WARNING,88.11881188118812,Repeated coordinates require interpretation,1.0.0
+04.5,Path3,data/raw/04/04/04.5/Radargrams/Path3.sgy,SPA03,absolute_geometry,UNKNOWN,False,absolute_crs_verified must be verified,1.0.0
+04.5,Path3,data/raw/04/04/04.5/Radargrams/Path3.sgy,SPA04,absolute_geometry,UNKNOWN,False,metric_scale_verified must be verified,1.0.0
+04.5,Path4,data/raw/04/04/04.5/Radargrams/Path4.sgy,META01,metadata,WARNING,[97],Binary interval: 98 ps,1.0.0
+04.5,Path4,data/raw/04/04/04.5/Radargrams/Path4.sgy,SIG02,signal,WARNING,13,Numerical-limit samples indicate potential saturation,1.0.0
+04.5,Path4,data/raw/04/04/04.5/Radargrams/Path4.sgy,DEP01,depth,UNKNOWN,False,Time-zero correction verified,1.0.0
+04.5,Path4,data/raw/04/04/04.5/Radargrams/Path4.sgy,DEP02,depth,UNKNOWN,No independent velocity calibration record,Propagation velocity independently calibrated,1.0.0
+04.5,Path4,data/raw/04/04/04.5/Radargrams/Path4.sgy,DEP03,depth,UNKNOWN,No verified antenna-height correction,Antenna-height effect documented,1.0.0
+04.5,Path4,data/raw/04/04/04.5/Radargrams/Path4.sgy,SPA01,relative_geometry,WARNING,86.34146341463415,Repeated coordinates require interpretation,1.0.0
+04.5,Path4,data/raw/04/04/04.5/Radargrams/Path4.sgy,SPA03,absolute_geometry,UNKNOWN,False,absolute_crs_verified must be verified,1.0.0
+04.5,Path4,data/raw/04/04/04.5/Radargrams/Path4.sgy,SPA04,absolute_geometry,UNKNOWN,False,metric_scale_verified must be verified,1.0.0
+04.6,Path1,data/raw/04/04/04.6/Radargrams/Path1.sgy,META01,metadata,WARNING,[97],Binary interval: 98 ps,1.0.0
+04.6,Path1,data/raw/04/04/04.6/Radargrams/Path1.sgy,SIG02,signal,WARNING,30,Numerical-limit samples indicate potential saturation,1.0.0
+04.6,Path1,data/raw/04/04/04.6/Radargrams/Path1.sgy,DEP01,depth,UNKNOWN,False,Time-zero correction verified,1.0.0
+04.6,Path1,data/raw/04/04/04.6/Radargrams/Path1.sgy,DEP02,depth,UNKNOWN,No independent velocity calibration record,Propagation velocity independently calibrated,1.0.0
+04.6,Path1,data/raw/04/04/04.6/Radargrams/Path1.sgy,DEP03,depth,UNKNOWN,No verified antenna-height correction,Antenna-height effect documented,1.0.0
+04.6,Path1,data/raw/04/04/04.6/Radargrams/Path1.sgy,SPA01,relative_geometry,WARNING,73.93364928909952,Repeated coordinates require interpretation,1.0.0
+04.6,Path1,data/raw/04/04/04.6/Radargrams/Path1.sgy,SPA03,absolute_geometry,UNKNOWN,False,absolute_crs_verified must be verified,1.0.0
+04.6,Path1,data/raw/04/04/04.6/Radargrams/Path1.sgy,SPA04,absolute_geometry,UNKNOWN,False,metric_scale_verified must be verified,1.0.0
+04.6,Path2,data/raw/04/04/04.6/Radargrams/Path2.sgy,META01,metadata,WARNING,[97],Binary interval: 98 ps,1.0.0
+04.6,Path2,data/raw/04/04/04.6/Radargrams/Path2.sgy,SIG02,signal,WARNING,8,Numerical-limit samples indicate potential saturation,1.0.0
+04.6,Path2,data/raw/04/04/04.6/Radargrams/Path2.sgy,DEP01,depth,UNKNOWN,False,Time-zero correction verified,1.0.0
+04.6,Path2,data/raw/04/04/04.6/Radargrams/Path2.sgy,DEP02,depth,UNKNOWN,No independent velocity calibration record,Propagation velocity independently calibrated,1.0.0
+04.6,Path2,data/raw/04/04/04.6/Radargrams/Path2.sgy,DEP03,depth,UNKNOWN,No verified antenna-height correction,Antenna-height effect documented,1.0.0
+04.6,Path2,data/raw/04/04/04.6/Radargrams/Path2.sgy,SPA01,relative_geometry,WARNING,70.95238095238095,Repeated coordinates require interpretation,1.0.0
+04.6,Path2,data/raw/04/04/04.6/Radargrams/Path2.sgy,SPA03,absolute_geometry,UNKNOWN,False,absolute_crs_verified must be verified,1.0.0
+04.6,Path2,data/raw/04/04/04.6/Radargrams/Path2.sgy,SPA04,absolute_geometry,UNKNOWN,False,metric_scale_verified must be verified,1.0.0
+04.6,Path3,data/raw/04/04/04.6/Radargrams/Path3.sgy,META01,metadata,WARNING,[97],Binary interval: 98 ps,1.0.0
+04.6,Path3,data/raw/04/04/04.6/Radargrams/Path3.sgy,SIG02,signal,WARNING,18,Numerical-limit samples indicate potential saturation,1.0.0
+04.6,Path3,data/raw/04/04/04.6/Radargrams/Path3.sgy,DEP01,depth,UNKNOWN,False,Time-zero correction verified,1.0.0
+04.6,Path3,data/raw/04/04/04.6/Radargrams/Path3.sgy,DEP02,depth,UNKNOWN,No independent velocity calibration record,Propagation velocity independently calibrated,1.0.0
+04.6,Path3,data/raw/04/04/04.6/Radargrams/Path3.sgy,DEP03,depth,UNKNOWN,No verified antenna-height correction,Antenna-height effect documented,1.0.0
+04.6,Path3,data/raw/04/04/04.6/Radargrams/Path3.sgy,SPA01,relative_geometry,WARNING,73.09417040358744,Repeated coordinates require interpretation,1.0.0
+04.6,Path3,data/raw/04/04/04.6/Radargrams/Path3.sgy,SPA03,absolute_geometry,UNKNOWN,False,absolute_crs_verified must be verified,1.0.0
+04.6,Path3,data/raw/04/04/04.6/Radargrams/Path3.sgy,SPA04,absolute_geometry,UNKNOWN,False,metric_scale_verified must be verified,1.0.0
+04.7,Path1,data/raw/04/04/04.7/Radargrams/Path1.sgy,META01,metadata,WARNING,[97],Binary interval: 98 ps,1.0.0
+04.7,Path1,data/raw/04/04/04.7/Radargrams/Path1.sgy,SIG02,signal,WARNING,10,Numerical-limit samples indicate potential saturation,1.0.0
+04.7,Path1,data/raw/04/04/04.7/Radargrams/Path1.sgy,DEP01,depth,UNKNOWN,False,Time-zero correction verified,1.0.0
+04.7,Path1,data/raw/04/04/04.7/Radargrams/Path1.sgy,DEP02,depth,UNKNOWN,No independent velocity calibration record,Propagation velocity independently calibrated,1.0.0
+04.7,Path1,data/raw/04/04/04.7/Radargrams/Path1.sgy,DEP03,depth,UNKNOWN,No verified antenna-height correction,Antenna-height effect documented,1.0.0
+04.7,Path1,data/raw/04/04/04.7/Radargrams/Path1.sgy,SPA01,relative_geometry,WARNING,66.82464454976304,Repeated coordinates require interpretation,1.0.0
+04.7,Path1,data/raw/04/04/04.7/Radargrams/Path1.sgy,SPA03,absolute_geometry,UNKNOWN,False,absolute_crs_verified must be verified,1.0.0
+04.7,Path1,data/raw/04/04/04.7/Radargrams/Path1.sgy,SPA04,absolute_geometry,UNKNOWN,False,metric_scale_verified must be verified,1.0.0
+04.7,Path2,data/raw/04/04/04.7/Radargrams/Path2.sgy,META01,metadata,WARNING,[97],Binary interval: 98 ps,1.0.0
+04.7,Path2,data/raw/04/04/04.7/Radargrams/Path2.sgy,SIG02,signal,WARNING,8,Numerical-limit samples indicate potential saturation,1.0.0
+04.7,Path2,data/raw/04/04/04.7/Radargrams/Path2.sgy,DEP01,depth,UNKNOWN,False,Time-zero correction verified,1.0.0
+04.7,Path2,data/raw/04/04/04.7/Radargrams/Path2.sgy,DEP02,depth,UNKNOWN,No independent velocity calibration record,Propagation velocity independently calibrated,1.0.0
+04.7,Path2,data/raw/04/04/04.7/Radargrams/Path2.sgy,DEP03,depth,UNKNOWN,No verified antenna-height correction,Antenna-height effect documented,1.0.0
+04.7,Path2,data/raw/04/04/04.7/Radargrams/Path2.sgy,SPA01,relative_geometry,WARNING,71.42857142857143,Repeated coordinates require interpretation,1.0.0
+04.7,Path2,data/raw/04/04/04.7/Radargrams/Path2.sgy,SPA03,absolute_geometry,UNKNOWN,False,absolute_crs_verified must be verified,1.0.0
+04.7,Path2,data/raw/04/04/04.7/Radargrams/Path2.sgy,SPA04,absolute_geometry,UNKNOWN,False,metric_scale_verified must be verified,1.0.0
+04.7,Path3,data/raw/04/04/04.7/Radargrams/Path3.sgy,META01,metadata,WARNING,[97],Binary interval: 98 ps,1.0.0
+04.7,Path3,data/raw/04/04/04.7/Radargrams/Path3.sgy,DEP01,depth,UNKNOWN,False,Time-zero correction verified,1.0.0
+04.7,Path3,data/raw/04/04/04.7/Radargrams/Path3.sgy,DEP02,depth,UNKNOWN,No independent velocity calibration record,Propagation velocity independently calibrated,1.0.0
+04.7,Path3,data/raw/04/04/04.7/Radargrams/Path3.sgy,DEP03,depth,UNKNOWN,No verified antenna-height correction,Antenna-height effect documented,1.0.0
+04.7,Path3,data/raw/04/04/04.7/Radargrams/Path3.sgy,SPA01,relative_geometry,WARNING,73.02904564315352,Repeated coordinates require interpretation,1.0.0
+04.7,Path3,data/raw/04/04/04.7/Radargrams/Path3.sgy,SPA03,absolute_geometry,UNKNOWN,False,absolute_crs_verified must be verified,1.0.0
+04.7,Path3,data/raw/04/04/04.7/Radargrams/Path3.sgy,SPA04,absolute_geometry,UNKNOWN,False,metric_scale_verified must be verified,1.0.0
+04.7,Path4,data/raw/04/04/04.7/Radargrams/Path4.sgy,META01,metadata,WARNING,[97],Binary interval: 98 ps,1.0.0
+04.7,Path4,data/raw/04/04/04.7/Radargrams/Path4.sgy,DEP01,depth,UNKNOWN,False,Time-zero correction verified,1.0.0
+04.7,Path4,data/raw/04/04/04.7/Radargrams/Path4.sgy,DEP02,depth,UNKNOWN,No independent velocity calibration record,Propagation velocity independently calibrated,1.0.0
+04.7,Path4,data/raw/04/04/04.7/Radargrams/Path4.sgy,DEP03,depth,UNKNOWN,No verified antenna-height correction,Antenna-height effect documented,1.0.0
+04.7,Path4,data/raw/04/04/04.7/Radargrams/Path4.sgy,SPA01,relative_geometry,WARNING,73.87755102040816,Repeated coordinates require interpretation,1.0.0
+04.7,Path4,data/raw/04/04/04.7/Radargrams/Path4.sgy,SPA03,absolute_geometry,UNKNOWN,False,absolute_crs_verified must be verified,1.0.0
+04.7,Path4,data/raw/04/04/04.7/Radargrams/Path4.sgy,SPA04,absolute_geometry,UNKNOWN,False,metric_scale_verified must be verified,1.0.0
+04.7,Path5,data/raw/04/04/04.7/Radargrams/Path5.sgy,META01,metadata,WARNING,[97],Binary interval: 98 ps,1.0.0
+04.7,Path5,data/raw/04/04/04.7/Radargrams/Path5.sgy,DEP01,depth,UNKNOWN,False,Time-zero correction verified,1.0.0
+04.7,Path5,data/raw/04/04/04.7/Radargrams/Path5.sgy,DEP02,depth,UNKNOWN,No independent velocity calibration record,Propagation velocity independently calibrated,1.0.0
+04.7,Path5,data/raw/04/04/04.7/Radargrams/Path5.sgy,DEP03,depth,UNKNOWN,No verified antenna-height correction,Antenna-height effect documented,1.0.0
+04.7,Path5,data/raw/04/04/04.7/Radargrams/Path5.sgy,SPA01,relative_geometry,WARNING,72.69076305220884,Repeated coordinates require interpretation,1.0.0
+04.7,Path5,data/raw/04/04/04.7/Radargrams/Path5.sgy,SPA03,absolute_geometry,UNKNOWN,False,absolute_crs_verified must be verified,1.0.0
+04.7,Path5,data/raw/04/04/04.7/Radargrams/Path5.sgy,SPA04,absolute_geometry,UNKNOWN,False,metric_scale_verified must be verified,1.0.0
+04.7,Path6,data/raw/04/04/04.7/Radargrams/Path6.sgy,META01,metadata,WARNING,[97],Binary interval: 98 ps,1.0.0
+04.7,Path6,data/raw/04/04/04.7/Radargrams/Path6.sgy,SIG02,signal,WARNING,4,Numerical-limit samples indicate potential saturation,1.0.0
+04.7,Path6,data/raw/04/04/04.7/Radargrams/Path6.sgy,DEP01,depth,UNKNOWN,False,Time-zero correction verified,1.0.0
+04.7,Path6,data/raw/04/04/04.7/Radargrams/Path6.sgy,DEP02,depth,UNKNOWN,No independent velocity calibration record,Propagation velocity independently calibrated,1.0.0
+04.7,Path6,data/raw/04/04/04.7/Radargrams/Path6.sgy,DEP03,depth,UNKNOWN,No verified antenna-height correction,Antenna-height effect documented,1.0.0
+04.7,Path6,data/raw/04/04/04.7/Radargrams/Path6.sgy,SPA01,relative_geometry,WARNING,75.50200803212851,Repeated coordinates require interpretation,1.0.0
+04.7,Path6,data/raw/04/04/04.7/Radargrams/Path6.sgy,SPA03,absolute_geometry,UNKNOWN,False,absolute_crs_verified must be verified,1.0.0
+04.7,Path6,data/raw/04/04/04.7/Radargrams/Path6.sgy,SPA04,absolute_geometry,UNKNOWN,False,metric_scale_verified must be verified,1.0.0
+04.8,Path1,data/raw/04/04/04.8/Radargrams/Path1.sgy,META01,metadata,WARNING,[97],Binary interval: 98 ps,1.0.0
+04.8,Path1,data/raw/04/04/04.8/Radargrams/Path1.sgy,SIG02,signal,WARNING,93,Numerical-limit samples indicate potential saturation,1.0.0
+04.8,Path1,data/raw/04/04/04.8/Radargrams/Path1.sgy,DEP01,depth,UNKNOWN,False,Time-zero correction verified,1.0.0
+04.8,Path1,data/raw/04/04/04.8/Radargrams/Path1.sgy,DEP02,depth,UNKNOWN,No independent velocity calibration record,Propagation velocity independently calibrated,1.0.0
+04.8,Path1,data/raw/04/04/04.8/Radargrams/Path1.sgy,DEP03,depth,UNKNOWN,No verified antenna-height correction,Antenna-height effect documented,1.0.0
+04.8,Path1,data/raw/04/04/04.8/Radargrams/Path1.sgy,SPA01,relative_geometry,WARNING,74.0506329113924,Repeated coordinates require interpretation,1.0.0
+04.8,Path1,data/raw/04/04/04.8/Radargrams/Path1.sgy,SPA03,absolute_geometry,UNKNOWN,False,absolute_crs_verified must be verified,1.0.0
+04.8,Path1,data/raw/04/04/04.8/Radargrams/Path1.sgy,SPA04,absolute_geometry,UNKNOWN,False,metric_scale_verified must be verified,1.0.0
+04.8,Path2,data/raw/04/04/04.8/Radargrams/Path2.sgy,META01,metadata,WARNING,[97],Binary interval: 98 ps,1.0.0
+04.8,Path2,data/raw/04/04/04.8/Radargrams/Path2.sgy,SIG02,signal,WARNING,69,Numerical-limit samples indicate potential saturation,1.0.0
+04.8,Path2,data/raw/04/04/04.8/Radargrams/Path2.sgy,DEP01,depth,UNKNOWN,False,Time-zero correction verified,1.0.0
+04.8,Path2,data/raw/04/04/04.8/Radargrams/Path2.sgy,DEP02,depth,UNKNOWN,No independent velocity calibration record,Propagation velocity independently calibrated,1.0.0
+04.8,Path2,data/raw/04/04/04.8/Radargrams/Path2.sgy,DEP03,depth,UNKNOWN,No verified antenna-height correction,Antenna-height effect documented,1.0.0
+04.8,Path2,data/raw/04/04/04.8/Radargrams/Path2.sgy,SPA01,relative_geometry,WARNING,76.0,Repeated coordinates require interpretation,1.0.0
+04.8,Path2,data/raw/04/04/04.8/Radargrams/Path2.sgy,SPA03,absolute_geometry,UNKNOWN,False,absolute_crs_verified must be verified,1.0.0
+04.8,Path2,data/raw/04/04/04.8/Radargrams/Path2.sgy,SPA04,absolute_geometry,UNKNOWN,False,metric_scale_verified must be verified,1.0.0
+04.8,Path3,data/raw/04/04/04.8/Radargrams/Path3.sgy,META01,metadata,WARNING,[97],Binary interval: 98 ps,1.0.0
+04.8,Path3,data/raw/04/04/04.8/Radargrams/Path3.sgy,SIG02,signal,WARNING,81,Numerical-limit samples indicate potential saturation,1.0.0
+04.8,Path3,data/raw/04/04/04.8/Radargrams/Path3.sgy,DEP01,depth,UNKNOWN,False,Time-zero correction verified,1.0.0
+04.8,Path3,data/raw/04/04/04.8/Radargrams/Path3.sgy,DEP02,depth,UNKNOWN,No independent velocity calibration record,Propagation velocity independently calibrated,1.0.0
+04.8,Path3,data/raw/04/04/04.8/Radargrams/Path3.sgy,DEP03,depth,UNKNOWN,No verified antenna-height correction,Antenna-height effect documented,1.0.0
+04.8,Path3,data/raw/04/04/04.8/Radargrams/Path3.sgy,SPA01,relative_geometry,WARNING,72.5,Repeated coordinates require interpretation,1.0.0
+04.8,Path3,data/raw/04/04/04.8/Radargrams/Path3.sgy,SPA03,absolute_geometry,UNKNOWN,False,absolute_crs_verified must be verified,1.0.0
+04.8,Path3,data/raw/04/04/04.8/Radargrams/Path3.sgy,SPA04,absolute_geometry,UNKNOWN,False,metric_scale_verified must be verified,1.0.0
