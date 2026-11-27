@@ -332,6 +332,200 @@ These tests validate selected computational components rather than the entire fi
 - GeoPackage
 - pytest
 
+## Automated Fieldwork Quality Assurance and Quality-Aware GIS
+
+### Research objective
+
+Reliable underground utility mapping requires more than automated
+reflection detection. It requires traceable field observations,
+consistent acquisition metadata, reproducible signal processing,
+defensible spatial referencing, and explicit assessment of data
+fitness for engineering applications.
+
+The extended framework operationalizes selected requirements of
+the proposed fieldwork standardization protocol through an
+automated, rule-based QA/QC engine and quality-aware GIS integration.
+
+### Automated QA/QC architecture
+
+The framework independently inspects raw RadarMap SEG-Y files
+and integrates upstream processing, metadata, signal, spatial,
+and provenance records.
+
+The assessment covers eight quality dimensions:
+
+- Data provenance and file integrity
+- Cross-stage data integration
+- Binary structural integrity
+- Signal quality
+- Acquisition metadata consistency
+- Relative spatial geometry
+- Absolute spatial referencing
+- Depth estimation and calibration
+
+The QA engine uses four explicit assessment states:
+
+| Status | Interpretation |
+|---|---|
+| PASS | Defined criterion satisfied |
+| WARNING | Potential issue requiring engineering review |
+| FAIL | Defined criterion not satisfied |
+| UNKNOWN | Insufficient evidence for a defensible decision |
+
+Status aggregation follows the precedence:
+
+`FAIL > UNKNOWN > WARNING > PASS`
+
+Unknown information is not treated as evidence of conformity.
+No arbitrary weighted quality score is imposed.
+
+### Real-data QA/QC results
+
+The framework was applied to 29 real GPR profiles from four
+survey activities, comprising 5,491 traces and 2,811,392
+amplitude samples.
+
+| Metric | Result |
+|---|---:|
+| Survey activities | 4 |
+| GPR profiles | 29 |
+| GPR traces | 5,491 |
+| Amplitude samples | 2,811,392 |
+| Executed quality checks | 812 |
+| PASS | 599 |
+| WARNING | 68 |
+| FAIL | 0 |
+| UNKNOWN | 145 |
+| Constant-amplitude traces | 0 |
+| Entirely zero traces | 0 |
+| Numerical-limit amplitude samples | 349 |
+
+All 29 profiles satisfied the implemented provenance,
+structural integrity, and cross-stage integration checks.
+
+The numerical-limit samples represent potential saturation
+indicators rather than independently confirmed signal clipping.
+
+The absence of FAIL classifications does not imply complete
+data conformity or operational certification.
+
+### Fitness-for-purpose assessment
+
+The framework evaluates suitability for distinct engineering
+applications rather than assigning a universal quality score.
+
+| Application | PASS | WARNING | FAIL | UNKNOWN |
+|---|---:|---:|---:|---:|
+| Signal analysis | 19 | 10 | 0 | 0 |
+| Time-domain interpretation | 0 | 29 | 0 | 0 |
+| Relative spatial mapping | 0 | 29 | 0 | 0 |
+| Quantitative depth estimation | 0 | 0 | 0 | 29 |
+| Absolute spatial mapping | 0 | 0 | 0 | 29 |
+
+Quantitative depth estimation and absolute utility mapping
+remain unverified because the necessary calibration and
+spatial-reference evidence is incomplete.
+
+![Fieldwork QA/QC dashboard](docs/figures/fieldwork_qa_dashboard.png)
+
+### Quality-aware GIS integration
+
+Profile-level quality classifications are integrated into
+eight GeoPackage layers using validated relational joins.
+
+| Survey activity | Trace features | Profile features |
+|---|---:|---:|
+| 07.1 | 1,357 | 9 |
+| 07.2 | 1,057 | 8 |
+| 07.3 | 1,617 | 1 |
+| 07.4 | 1,460 | 11 |
+| **Total** | **5,491** | **29** |
+
+The resulting GeoPackage contains 5,520 spatial features
+with profile-level quality information.
+
+The export workflow verifies:
+
+- Feature counts
+- Profile and trace identifiers
+- Relational join completeness
+- Geometry validity
+- Exact geometry preservation during export
+- Preservation of QA status attributes
+- Preservation of the existing CRS state
+- Coverage of all 29 profile identifiers
+
+Quality attributes inherited by individual trace features
+represent profile-level assessments, not independently
+validated trace-level quality classifications.
+
+No geographic CRS or metric coordinate scale is assigned
+without supporting evidence.
+
+#### Example quality-aware maps
+
+The following maps use independent local coordinate origins
+and unverified native coordinate units.
+
+![Survey 07.1](docs/figures/07.1_quality_aware_map.png)
+
+![Survey 07.2](docs/figures/07.2_quality_aware_map.png)
+
+![Survey 07.3](docs/figures/07.3_quality_aware_map.png)
+
+![Survey 07.4](docs/figures/07.4_quality_aware_map.png)
+
+### Software verification
+
+The project currently includes 44 successfully executed
+automated software tests:
+
+- 13 tests for physical hyperbola assessment and signal processing.
+- 31 tests for QA/QC utility functions and binary-data inspection.
+
+The QA/QC tests cover status aggregation, metadata parsing,
+binary file integrity, sampling inconsistencies, constant
+traces, potential saturation, unsupported formats, truncated
+files, and cryptographic hashing.
+
+The GIS integration module additionally performs runtime
+validation and GeoPackage read-back checks.
+
+Dedicated GIS unit tests and comprehensive integration tests
+of every profile-level QA decision remain future work.
+
+Software verification does not establish field utility
+detection accuracy.
+
+### Reproducing the extended workflow
+
+After completing the preceding processing stages, run:
+
+```bash
+python src/12_fieldwork_quality_assurance.py
+python src/13_quality_aware_gis_integration.py
+python -m pytest tests -v
+```
+
+### Published results
+
+- [Fieldwork QA/QC summary](docs/results/fieldwork_qa_summary.json)
+- [Survey activity QA summary](docs/results/fieldwork_qa_activity_summary.csv)
+- [Quality-aware GIS summary](docs/results/quality_aware_gis_summary.json)
+- [GIS layer validation results](docs/results/quality_aware_gis_layers.csv)
+
+### Engineering significance
+
+The extended workflow demonstrates how field acquisition
+records, vendor-specific metadata, signal processing,
+physical interpretation, automated quality assessment,
+and spatial data management can be integrated into a
+reproducible engineering decision-support framework.
+
+The implementation is a research prototype, not a certified
+utility mapping standard or an operationally validated
+utility detection system.
+
 ## 16. Research Limitations
 
 - Absolute coordinate reference system and metric scale remain unverified.

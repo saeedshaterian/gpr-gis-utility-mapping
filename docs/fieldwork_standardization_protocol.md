@@ -1,6 +1,6 @@
 # Proposed GPR Fieldwork and Data Management Protocol
 
-**Version:** 0.1  
+**Version:** 0.2
 **Status:** Research prototype — not an operationally certified standard  
 **Application:** Underground utility mapping using GPR and GIS
 
@@ -248,3 +248,111 @@ Future work should investigate:
 Reliable underground utility mapping requires more than reflection detection. It requires traceable acquisition records, standardized metadata, defensible spatial referencing, reproducible processing, uncertainty assessment and independent verification.
 
 The proposed protocol provides a research-oriented foundation for integrating these requirements into a unified GPR–GIS workflow.
+
+## 17. Operationalization of Quality Assurance Requirements
+
+### 17.1 Automated quality assessment
+
+Selected requirements of this protocol have been implemented
+in a reproducible Python-based QA/QC engine.
+
+The implementation evaluates data provenance, structural
+integrity, metadata consistency, signal quality, spatial
+geometry, and calibration evidence.
+
+Each quality check records:
+
+- Survey and profile identifiers
+- Source file
+- Rule identifier
+- Quality dimension
+- Observed value
+- Assessment criterion
+- Assessment status
+- Rule version
+
+The implemented rule version is 1.0.0.
+
+### 17.2 Quality decision policy
+
+Four assessment states are used:
+
+- PASS: the defined criterion is satisfied.
+- WARNING: an observed issue requires engineering review.
+- FAIL: the defined criterion is not satisfied.
+- UNKNOWN: available evidence is insufficient.
+
+For aggregate assessments, the decision precedence is:
+
+FAIL > UNKNOWN > WARNING > PASS.
+
+The policy prevents missing calibration or spatial-reference
+information from being interpreted as successful verification.
+
+### 17.3 Fitness-for-purpose classification
+
+Data suitability is evaluated separately for:
+
+1. Signal analysis.
+2. Time-domain interpretation.
+3. Relative spatial mapping.
+4. Quantitative depth estimation.
+5. Absolute spatial mapping.
+
+Passing a signal-quality assessment does not imply that the
+same data are suitable for absolute utility localization.
+
+### 17.4 Pilot implementation results
+
+The automated QA/QC engine executed 812 quality checks
+across 29 real GPR profiles and 5,491 traces.
+
+The resulting classifications were:
+
+- 599 PASS.
+- 68 WARNING.
+- 0 FAIL.
+- 145 UNKNOWN.
+
+All 29 profiles passed the implemented provenance,
+structural integrity, and integration assessments.
+
+Absolute spatial mapping and quantitative depth estimation
+remain unverified for all profiles.
+
+### 17.5 Spatial quality information delivery
+
+Profile-level quality attributes have been integrated into
+eight GIS layers containing 5,491 trace points and 29
+profile lines.
+
+Exported layers undergo automated relational validation,
+feature-count verification, geometry validation, and
+read-back comparison.
+
+Quality information inherited by trace features must remain
+explicitly identified as profile-level assessment information.
+
+### 17.6 Verification and implementation boundaries
+
+The project has successfully executed 44 automated software
+tests, including 31 tests associated with the QA/QC module.
+
+The GIS integration workflow includes runtime validation
+and read-back checks.
+
+The implemented rules represent a research-oriented
+operationalization of selected protocol requirements.
+They do not establish conformity with an accredited
+utility mapping standard.
+
+The following requirements remain open:
+
+- Independent coordinate-reference verification.
+- Metric-scale verification.
+- Independent propagation-velocity calibration.
+- Time-zero and antenna-height correction.
+- Automated enforcement of interpretation evidence levels.
+- Comprehensive integration testing.
+- Quantitative field ground-truth validation.
+- Operational acceptance criteria validated with field experts.

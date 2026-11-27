@@ -1,0 +1,96 @@
+{
+    "profiles": 29,
+    "survey_activities": 4,
+    "gis_layers": 8,
+    "trace_features": 5491,
+    "profile_features": 29,
+    "profile_coverage_validated": true,
+    "absolute_mapping_pass_profiles": 0,
+    "quantitative_depth_pass_profiles": 0,
+    "original_geopackage_preserved": true,
+    "qa_scope": "Profile-level assessment",
+    "utility_confirmation": "Not established by QA/QC",
+    "output": "gis/gpr_quality_aware_survey.gpkg",
+    "layers": [
+        {
+            "source_layer": "traces_07_1",
+            "output_layer": "qa_traces_07_1",
+            "feature_type": "trace",
+            "feature_count": 1357,
+            "geometry_type": "Point",
+            "qa_join_validated": true,
+            "geometry_preserved": true,
+            "crs_preserved": true
+        },
+        {
+            "source_layer": "profiles_07_1",
+            "output_layer": "qa_profiles_07_1",
+            "feature_type": "profile",
+            "feature_count": 9,
+            "geometry_type": "LineString",
+            "qa_join_validated": true,
+            "geometry_preserved": true,
+            "crs_preserved": true
+        },
+        {
+            "source_layer": "traces_07_2",
+            "output_layer": "qa_traces_07_2",
+            "feature_type": "trace",
+            "feature_count": 1057,
+            "geometry_type": "Point",
+            "qa_join_validated": true,
+            "geometry_preserved": true,
+            "crs_preserved": true
+        },
+        {
+            "source_layer": "profiles_07_2",
+            "output_layer": "qa_profiles_07_2",
+            "feature_type": "profile",
+            "feature_count": 8,
+            "geometry_type": "LineString",
+            "qa_join_validated": true,
+            "geometry_preserved": true,
+            "crs_preserved": true
+        },
+        {
+            "source_layer": "traces_07_3",
+            "output_layer": "qa_traces_07_3",
+            "feature_type": "trace",
+            "feature_count": 1617,
+            "geometry_type": "Point",
+            "qa_join_validated": true,
+            "geometry_preserved": true,
+            "crs_preserved": true
+        },
+        {
+            "source_layer": "profiles_07_3",
+            "output_layer": "qa_profiles_07_3",
+            "feature_type": "profile",
+            "feature_count": 1,
+            "geometry_type": "LineString",
+            "qa_join_validated": true,
+            "geometry_preserved": true,
+            "crs_preserved": true
+        },
+        {
+            "source_layer": "traces_07_4",
+            "output_layer": "qa_traces_07_4",
+            "feature_type": "trace",
+            "feature_count": 1460,
+            "geometry_type": "Point",
+            "qa_join_validated": true,
+            "geometry_preserved": true,
+            "crs_preserved": true
+        },
+        {
+            "source_layer": "profiles_07_4",
+            "output_layer": "qa_profiles_07_4",
+            "feature_type": "profile",
+            "feature_count": 11,
+            "geometry_type": "LineString",
+            "qa_join_validated": true,
+            "geometry_preserved": true,
+            "crs_preserved": true
+        }
+    ]
+}

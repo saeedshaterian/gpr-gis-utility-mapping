@@ -41,3 +41,7 @@ outputs/
 # Operating system files
 .DS_Store
 Thumbs.db
+# Local QGIS project files
+*.qgz
+*.qgs
+*.qgs~
