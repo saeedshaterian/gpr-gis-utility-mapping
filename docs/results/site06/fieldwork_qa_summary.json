@@ -1,0 +1,104 @@
+{
+    "rule_version": "1.0.0",
+    "profiles": 64,
+    "survey_activities": 6,
+    "total_checks": 1792,
+    "check_status_counts": {
+        "PASS": 1280,
+        "WARNING": 192,
+        "FAIL": 0,
+        "UNKNOWN": 320
+    },
+    "profile_status_counts": {
+        "provenance_status": {
+            "PASS": 64,
+            "WARNING": 0,
+            "FAIL": 0,
+            "UNKNOWN": 0
+        },
+        "integration_status": {
+            "PASS": 64,
+            "WARNING": 0,
+            "FAIL": 0,
+            "UNKNOWN": 0
+        },
+        "structure_status": {
+            "PASS": 64,
+            "WARNING": 0,
+            "FAIL": 0,
+            "UNKNOWN": 0
+        },
+        "signal_status": {
+            "PASS": 0,
+            "WARNING": 64,
+            "FAIL": 0,
+            "UNKNOWN": 0
+        },
+        "metadata_status": {
+            "PASS": 0,
+            "WARNING": 64,
+            "FAIL": 0,
+            "UNKNOWN": 0
+        },
+        "relative_geometry_status": {
+            "PASS": 0,
+            "WARNING": 64,
+            "FAIL": 0,
+            "UNKNOWN": 0
+        },
+        "absolute_geometry_status": {
+            "PASS": 0,
+            "WARNING": 0,
+            "FAIL": 0,
+            "UNKNOWN": 64
+        },
+        "depth_status": {
+            "PASS": 0,
+            "WARNING": 0,
+            "FAIL": 0,
+            "UNKNOWN": 64
+        },
+        "signal_analysis_status": {
+            "PASS": 0,
+            "WARNING": 64,
+            "FAIL": 0,
+            "UNKNOWN": 0
+        },
+        "time_domain_interpretation_status": {
+            "PASS": 0,
+            "WARNING": 64,
+            "FAIL": 0,
+            "UNKNOWN": 0
+        },
+        "relative_mapping_status": {
+            "PASS": 0,
+            "WARNING": 64,
+            "FAIL": 0,
+            "UNKNOWN": 0
+        },
+        "quantitative_depth_status": {
+            "PASS": 0,
+            "WARNING": 0,
+            "FAIL": 0,
+            "UNKNOWN": 64
+        },
+        "absolute_mapping_status": {
+            "PASS": 0,
+            "WARNING": 0,
+            "FAIL": 0,
+            "UNKNOWN": 64
+        }
+    },
+    "limitations": [
+        "Pilot-specific SEG-Y format",
+        "Research QA rules, not certified standards",
+        "Potential saturation is not confirmed clipping",
+        "Repeated coordinates do not prove stationary acquisition",
+        "Checks do not establish utility detection accuracy",
+        "Unknown calibration is not evidence of conformity"
+    ],
+    "total_trace_count": 12900,
+    "total_constant_traces": 0,
+    "total_all_zero_traces": 0,
+    "total_limit_samples": 7723
+}

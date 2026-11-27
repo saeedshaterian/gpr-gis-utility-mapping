@@ -1,0 +1,33 @@
+{
+    "discovered_files": 64,
+    "successful_files": 64,
+    "failed_files": 0,
+    "coordinate_reference_system": "Unverified",
+    "coordinate_distance_units": "Native units",
+    "nominal_trace_spacing_m": 0.02,
+    "total_traces": 12900,
+    "coordinate_scalars": [
+        -1000
+    ],
+    "elevation_scalars": [
+        1
+    ],
+    "coordinate_unit_codes": [
+        2
+    ],
+    "measurement_system_codes": [
+        1
+    ],
+    "binary_interval_values": [
+        98
+    ],
+    "source_x_min": 1140874.58,
+    "source_x_max": 1140878.939,
+    "source_y_min": 1168150.44,
+    "source_y_max": 1168150.548,
+    "source_xy_zero_count": 0,
+    "source_cdp_identical_count": 0,
+    "total_nominal_length_m": 256.72,
+    "total_source_length_native": 1.2060416302386356,
+    "total_cdp_length_native": 17870565015.56636
+}

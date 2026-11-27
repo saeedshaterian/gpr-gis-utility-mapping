@@ -1,0 +1,21 @@
+{
+    "profiles_analyzed": 64,
+    "total_traces": 12900,
+    "total_unique_positions_per_profile": 1236,
+    "total_zero_steps": 11643,
+    "profiles_with_valid_arcsecond_conversion": 0,
+    "profiles_with_invalid_arcsecond_conversion": 64,
+    "nominal_to_native_ratio_min": 101.59530630521127,
+    "nominal_to_native_ratio_max": 766.6666600025364,
+    "nominal_to_native_ratio_median": 201.577381152583,
+    "reference_images_found": 12,
+    "absolute_crs_verified": false,
+    "cdp_coordinates_accepted": false,
+    "time_interval_hypothesis": {
+        "raw_value": 98,
+        "candidate_unit": "picoseconds",
+        "candidate_dt_ns": 0.098,
+        "candidate_window_ns": 50.176,
+        "verified": false
+    }
+}

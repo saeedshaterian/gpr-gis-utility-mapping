@@ -1,0 +1,4 @@
+site_id,profiles,survey_activities,traces,amplitude_samples,nominal_length_m,coordinate_transitions,zero_steps,weighted_zero_step_pct,numerical_limit_samples,weighted_limit_samples_pct,numerical_limits_per_million,qa_checks,qa_pass,qa_warning,qa_fail,qa_unknown,qa_warning_pct,signal_warning_profiles,signal_warning_profiles_pct,absolute_mapping_pass_profiles,quantitative_depth_pass_profiles
+04,28,8,5284,2705408,105.12,5256,4089,77.79680365296804,512,0.018925056775170326,189.25056775170324,784,567,77,0,140,9.821428571428571,21,75.0,0,0
+06,64,6,12900,6604800,256.72,12836,11643,90.70582736054845,7723,0.11693011143410853,1169.3011143410852,1792,1280,192,0,320,10.714285714285714,64,100.0,0,0
+07,29,4,5491,2811392,109.24000000000001,5462,3466,63.45660930062248,349,0.012413779366235658,124.13779366235659,812,599,68,0,145,8.374384236453203,10,34.48275862068966,0,0

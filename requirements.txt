@@ -11,3 +11,4 @@ scikit-learn
 h5py
 pytest
 jupyterlab
+adjustText==1.4.0

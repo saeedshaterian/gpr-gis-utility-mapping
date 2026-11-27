@@ -1,0 +1,17 @@
+{
+    "metadata_source": "Metadata.csv",
+    "metadata_md5": "febeb6410d5010fefcc5854dcd7c3f56",
+    "survey_count": 125,
+    "column_count": 25,
+    "unique_location_ids": 125,
+    "duplicate_location_ids": 0,
+    "project_count": 13,
+    "reported_utility_total": 607.0,
+    "missing_utility_counts": 6,
+    "invalid_utility_counts": 0,
+    "invalid_permittivity": 0,
+    "permittivity_min": 8.16,
+    "permittivity_max": 19.46,
+    "raw_file_count": 76,
+    "segy_file_count": 64
+}

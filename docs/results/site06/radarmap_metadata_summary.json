@@ -1,0 +1,19 @@
+{
+    "discovered_profiles": 64,
+    "standardized_profiles": 64,
+    "failed_profiles": 0,
+    "absolute_crs_verified": false,
+    "depth_model": "Homogeneous dielectric medium; no time-zero or antenna-height correction",
+    "total_traces": 12900,
+    "valid_marker_indicators": 12900,
+    "positive_field_marks": 0,
+    "profiles_with_positive_marks": 0,
+    "profiles_with_confirmed_time_unit": 64,
+    "profiles_with_permittivity": 64,
+    "sample_intervals_ns": [
+        0.098
+    ],
+    "relative_permittivity_values": [
+        9.0
+    ]
+}

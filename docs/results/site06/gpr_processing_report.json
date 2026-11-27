@@ -1,0 +1,24 @@
+{
+    "discovered_files": 64,
+    "processed_files": 64,
+    "failed_files": 0,
+    "processing_parameters": {
+        "trace_spacing_m": 0.02,
+        "nominal_time_window_ns": 50.0,
+        "nominal_dt_ns": 0.09765625,
+        "dewow_window_samples": 21,
+        "dewow_window_ns": 2.05078125,
+        "gain_exponent": 1.5,
+        "maximum_gain": 10.0,
+        "display_percentile": 98.0
+    },
+    "coordinate_reference_system": "Unverified",
+    "time_axis": "Nominal documentation-based",
+    "processing_status": "Exploratory",
+    "total_traces": 12900,
+    "total_amplitude_samples": 6604800,
+    "total_nominal_profile_length_m": 256.72,
+    "total_limit_samples": 7723,
+    "total_limit_samples_pct": 0.11693011143410853,
+    "profiles_with_limit_samples": 64
+}

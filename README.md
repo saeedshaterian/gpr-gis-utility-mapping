@@ -1,19 +1,14 @@
 # GPR–GIS Integration and Fieldwork Standardization for Underground Utility Mapping
-
 **Independent Engineering Research Project**
-
 **Author:** Saeed Shaterian Bidgoli
 
-**Status:** Research prototype | Synthetic benchmark completed | 13 unit tests passed
-
+**Status:** Research prototype | Three-site QA/QC assessment | 62 software tests passed | Release v0.4.0
 ## 1. Project Overview
-
 This project develops a reproducible engineering workflow for ground-penetrating radar (GPR) signal processing, spatial data integration, metadata standardization, quality control and physics-based interpretation of underground utility survey data.
 
 The research combines real-world GPR observations with analytical synthetic experiments to investigate the challenges associated with reliable underground utility mapping and standardized fieldwork data management.
 
 ## 2. Research Objectives
-
 - Develop a reproducible GPR data processing pipeline.
 - Investigate vendor-specific SEG-Y encoding and metadata conventions.
 - Identify spatial data quality and coordinate referencing limitations.
@@ -24,18 +19,17 @@ The research combines real-world GPR observations with analytical synthetic expe
 - Propose a standardized fieldwork and data management protocol.
 
 ## 3. Dataset and Provenance
-
 The project uses publicly accessible research data available through 4TU.ResearchData.
 
-**Dataset DOI:**  
-https://doi.org/10.4121/96303227-5886-41c9-8607-70fdd2cfe7c1
+**Dataset DOI:**
+https\://doi.org/10.4121/96303227-5886-41c9-8607-70fdd2cfe7c1
 
-**Associated research publication:**  
-https://pmc.ncbi.nlm.nih.gov/articles/PMC10973596/
+**Associated research publication:**
+https\://pmc.ncbi.nlm.nih.gov/articles/PMC10973596/
 
 The metadata inventory covers 125 survey activities across 13 projects.
 
-Project 07 was selected as the initial pilot dataset.
+Project 07 was selected as the initial pilot dataset. Sites 04 and 06 were subsequently evaluated using the frozen v0.2.0 processing and QA/QC workflow. Sections 5–10 describe the Site 07 pilot unless otherwise stated.
 
 | Dataset characteristic | Value |
 |---|---:|
@@ -54,7 +48,6 @@ Project 07 was selected as the initial pilot dataset.
 Original datasets are not redistributed in this repository. Users should obtain them directly from the original data provider and comply with the applicable dataset licence.
 
 ## 4. Research Workflow
-
 ```mermaid
 flowchart TD
     A[Raw SEG-Y and survey metadata] --> B[Dataset inventory and quality audit]
@@ -70,13 +63,17 @@ flowchart TD
     I --> J[Physics-based hyperbola assessment]
     J --> K[Depth sensitivity analysis]
     J --> L[Synthetic benchmark]
-    H --> M[Fieldwork standardization protocol]
+    H --> Q[Automated QA/QC]
+    D --> Q
+    G --> Q
+    Q --> R[Quality-aware GIS]
+    R --> S[Multi-site statistical assessment]
+    S --> M[Fieldwork standardization protocol]
     K --> M
     L --> M
 ```
 
 ## 5. SEG-Y Decoding and Metadata Standardization
-
 The pilot dataset contains vendor-specific SEG-Y conventions associated with RadarMap software.
 
 The workflow investigates:
@@ -92,7 +89,6 @@ The workflow investigates:
 All 29 pilot radargrams were successfully decoded, with no nonfinite amplitude samples.
 
 ## 6. GPR Signal Processing
-
 The exploratory processing pipeline incorporates:
 
 - DC-offset removal.
@@ -107,7 +103,6 @@ A total of 349 amplitude samples were identified at the numerical representation
 These samples are treated as potential saturation indicators rather than confirmed clipping.
 
 ## 7. Spatial Data Quality and GIS Integration
-
 The spatial workflow extracts trace-level coordinates and constructs exploratory relative survey geometries.
 
 The GIS output contains eight layers representing trace positions and acquisition profiles across four survey activities.
@@ -125,7 +120,6 @@ The absolute coordinate reference system and metric scale remain unverified.
 Consequently, the GIS outputs are classified as exploratory relative geometries and must not be used as authoritative utility location maps.
 
 ## 8. Reflection Candidate Detection
-
 An exploratory signal-based algorithm identified 129 reflection candidates across 28 of the 29 radargrams.
 
 The detection workflow uses signal-envelope information, robust amplitude scoring and spatial-temporal separation criteria.
@@ -133,7 +127,6 @@ The detection workflow uses signal-envelope information, robust amplitude scorin
 Reflection candidates are not equivalent to confirmed underground utilities.
 
 ## 9. Physics-Based Hyperbola Assessment
-
 The assessment algorithm evaluates candidate reflections using an analytical point-diffractor travel-time model:
 
 ```text
@@ -161,7 +154,6 @@ The project also generated 996 depth sensitivity records using alternative diele
 No field utilities have been independently confirmed.
 
 ## 10. Synthetic Benchmark
-
 The physics-based assessment algorithm was evaluated using 576 analytical synthetic experiments.
 
 The experimental design includes:
@@ -175,7 +167,6 @@ The experimental design includes:
 The scenarios include isolated hyperbolic reflections, mixed reflections, horizontal reflectors and noise-only signals.
 
 ### Classification Results
-
 | Metric | Result |
 |---|---:|
 | Total experiments | 576 |
@@ -191,7 +182,6 @@ The scenarios include isolated hyperbolic reflections, mixed reflections, horizo
 | Accuracy | 96.875% |
 
 ### Physical Parameter Estimation
-
 Errors were calculated for the 270 accepted positive synthetic cases.
 
 | Parameter | MAE | RMSE |
@@ -204,11 +194,9 @@ Errors were calculated for the 270 accepted positive synthetic cases.
 These results describe candidate-conditioned synthetic model assessment. They do not establish end-to-end detection accuracy or field utility identification performance.
 
 ### Synthetic Benchmark Visualization
-
 ![Synthetic benchmark noise sensitivity](docs/figures/noise_sensitivity.png)
 
 ## 11. Fieldwork and Data Management Standardization
-
 A proposed fieldwork protocol translates the pilot study findings into practical requirements for future utility mapping surveys.
 
 The protocol addresses:
@@ -228,7 +216,6 @@ Read the [proposed fieldwork standardization protocol](docs/fieldwork_standardiz
 The protocol is a research proposal, not a certified operational standard.
 
 ## 12. Repository Structure
-
 ```text
 gpr-gis-utility-mapping/
 ├── src/
@@ -242,12 +229,18 @@ gpr-gis-utility-mapping/
 │   ├── 08_relative_gis_integration.py
 │   ├── 09_reflection_candidate_detection.py
 │   ├── 10_hyperbola_assessment.py
-│   └── 11_synthetic_benchmark.py
+│   ├── 11_synthetic_benchmark.py
+│   ├── 12_fieldwork_quality_assurance.py
+│   ├── 13_quality_aware_gis_integration.py
+│   └── 14_cross_site_quality_analysis.py
 ├── tests/
-│   └── test_hyperbola_assessment.py
+│   ├── test_hyperbola_assessment.py
+│   ├── test_fieldwork_quality_assurance.py
+│   └── test_cross_site_quality_analysis.py
 ├── docs/
 │   ├── fieldwork_standardization_protocol.md
-│   └── figures/
+│   ├── figures/
+│   └── results/
 ├── requirements.txt
 ├── .gitignore
 └── README.md
@@ -256,7 +249,6 @@ gpr-gis-utility-mapping/
 Raw data, processed binary files, generated GIS databases and unreviewed outputs are excluded from version control.
 
 ## 13. Installation and Reproducibility
-
 The project was developed and tested using Python 3.12.10 on Windows.
 
 Create a virtual environment:
@@ -296,8 +288,7 @@ python -m pytest tests -v
 ```
 
 ## 14. Software Testing
-
-The software test suite includes 13 tests covering:
+The original 13 tests cover:
 
 - Analytical hyperbola calculations.
 - Hyperbola symmetry and apex behaviour.
@@ -309,7 +300,7 @@ The software test suite includes 13 tests covering:
 - Synthetic hyperbola acceptance.
 - Horizontal reflection rejection.
 
-Latest local test result:
+Original pilot test result (historical):
 
 ```text
 13 passed in 3.93s
@@ -318,7 +309,6 @@ Latest local test result:
 These tests validate selected computational components rather than the entire field interpretation workflow.
 
 ## 15. Technologies
-
 - Python
 - NumPy
 - pandas
@@ -331,25 +321,31 @@ These tests validate selected computational components rather than the entire fi
 - Pyogrio
 - GeoPackage
 - pytest
+- adjustText (1.4.0)
 
 ## Automated Fieldwork Quality Assurance and Quality-Aware GIS
-
 ### Research objective
-
 Reliable underground utility mapping requires more than automated
+
 reflection detection. It requires traceable field observations,
+
 consistent acquisition metadata, reproducible signal processing,
+
 defensible spatial referencing, and explicit assessment of data
+
 fitness for engineering applications.
 
 The extended framework operationalizes selected requirements of
+
 the proposed fieldwork standardization protocol through an
+
 automated, rule-based QA/QC engine and quality-aware GIS integration.
 
 ### Automated QA/QC architecture
-
 The framework independently inspects raw RadarMap SEG-Y files
+
 and integrates upstream processing, metadata, signal, spatial,
+
 and provenance records.
 
 The assessment covers eight quality dimensions:
@@ -377,12 +373,14 @@ Status aggregation follows the precedence:
 `FAIL > UNKNOWN > WARNING > PASS`
 
 Unknown information is not treated as evidence of conformity.
+
 No arbitrary weighted quality score is imposed.
 
 ### Real-data QA/QC results
-
 The framework was applied to 29 real GPR profiles from four
+
 survey activities, comprising 5,491 traces and 2,811,392
+
 amplitude samples.
 
 | Metric | Result |
@@ -401,17 +399,20 @@ amplitude samples.
 | Numerical-limit amplitude samples | 349 |
 
 All 29 profiles satisfied the implemented provenance,
+
 structural integrity, and cross-stage integration checks.
 
 The numerical-limit samples represent potential saturation
+
 indicators rather than independently confirmed signal clipping.
 
 The absence of FAIL classifications does not imply complete
+
 data conformity or operational certification.
 
 ### Fitness-for-purpose assessment
-
 The framework evaluates suitability for distinct engineering
+
 applications rather than assigning a universal quality score.
 
 | Application | PASS | WARNING | FAIL | UNKNOWN |
@@ -423,14 +424,16 @@ applications rather than assigning a universal quality score.
 | Absolute spatial mapping | 0 | 0 | 0 | 29 |
 
 Quantitative depth estimation and absolute utility mapping
+
 remain unverified because the necessary calibration and
+
 spatial-reference evidence is incomplete.
 
 ![Fieldwork QA/QC dashboard](docs/figures/fieldwork_qa_dashboard.png)
 
 ### Quality-aware GIS integration
-
 Profile-level quality classifications are integrated into
+
 eight GeoPackage layers using validated relational joins.
 
 | Survey activity | Trace features | Profile features |
@@ -439,9 +442,10 @@ eight GeoPackage layers using validated relational joins.
 | 07.2 | 1,057 | 8 |
 | 07.3 | 1,617 | 1 |
 | 07.4 | 1,460 | 11 |
-| **Total** | **5,491** | **29** |
+| ****Total**** | ****5,491**** | ****29**** |
 
 The resulting GeoPackage contains 5,520 spatial features
+
 with profile-level quality information.
 
 The export workflow verifies:
@@ -456,15 +460,18 @@ The export workflow verifies:
 - Coverage of all 29 profile identifiers
 
 Quality attributes inherited by individual trace features
+
 represent profile-level assessments, not independently
+
 validated trace-level quality classifications.
 
 No geographic CRS or metric coordinate scale is assigned
+
 without supporting evidence.
 
 #### Example quality-aware maps
-
 The following maps use independent local coordinate origins
+
 and unverified native coordinate units.
 
 ![Survey 07.1](docs/figures/07.1_quality_aware_map.png)
@@ -476,29 +483,35 @@ and unverified native coordinate units.
 ![Survey 07.4](docs/figures/07.4_quality_aware_map.png)
 
 ### Software verification
+The project currently includes 62 successfully executed
 
-The project currently includes 44 successfully executed
 automated software tests:
 
 - 13 tests for physical hyperbola assessment and signal processing.
 - 31 tests for QA/QC utility functions and binary-data inspection.
+- 18 tests for cross-site aggregation, normalization and input validation.
 
 The QA/QC tests cover status aggregation, metadata parsing,
+
 binary file integrity, sampling inconsistencies, constant
+
 traces, potential saturation, unsupported formats, truncated
+
 files, and cryptographic hashing.
 
 The GIS integration module additionally performs runtime
+
 validation and GeoPackage read-back checks.
 
 Dedicated GIS unit tests and comprehensive integration tests
+
 of every profile-level QA decision remain future work.
 
 Software verification does not establish field utility
+
 detection accuracy.
 
 ### Reproducing the extended workflow
-
 After completing the preceding processing stages, run:
 
 ```bash
@@ -508,26 +521,29 @@ python -m pytest tests -v
 ```
 
 ### Published results
-
 - [Fieldwork QA/QC summary](docs/results/fieldwork_qa_summary.json)
 - [Survey activity QA summary](docs/results/fieldwork_qa_activity_summary.csv)
 - [Quality-aware GIS summary](docs/results/quality_aware_gis_summary.json)
 - [GIS layer validation results](docs/results/quality_aware_gis_layers.csv)
 
 ### Engineering significance
-
 The extended workflow demonstrates how field acquisition
+
 records, vendor-specific metadata, signal processing,
+
 physical interpretation, automated quality assessment,
+
 and spatial data management can be integrated into a
+
 reproducible engineering decision-support framework.
 
 The implementation is a research prototype, not a certified
+
 utility mapping standard or an operationally validated
+
 utility detection system.
 
 ## 16. Research Limitations
-
 - Absolute coordinate reference system and metric scale remain unverified.
 - Quantitative field ground-truth matching has not been completed.
 - Local straight-track assumptions remain unverified.
@@ -540,7 +556,6 @@ utility detection system.
 - Fixed spatial assessment windows prevented complete assessment of 46 real reflection candidates.
 
 ## 17. Future Research
-
 Future development will focus on:
 
 - Coordinate encoding recovery and verified spatial referencing.
@@ -555,7 +570,6 @@ Future development will focus on:
 - Standardized uncertainty and quality reporting.
 
 ## 18. Author
-
 Saeed Shaterian Bidgoli
 
 M.Sc. Petroleum Engineering — Drilling and Production
@@ -563,75 +577,94 @@ M.Sc. Petroleum Engineering — Drilling and Production
 Research interests: subsurface characterization, applied geophysics, numerical modelling, scientific computing, engineering data management and GIS-based infrastructure mapping.
 
 ## 19. Acknowledgements
-
 The original GPR dataset and associated research are acknowledged through the dataset DOI and publication referenced above.
 
 This repository represents an independent research and software development project and does not imply institutional affiliation with the original dataset providers.
 
-## Cross-Site Workflow Transferability Assessment
+## Multi-Site Workflow Transferability and Statistical Quality Assessment
 
-The published v0.2.0 framework (commit f342758) was evaluated
-on an additional survey site (Site 04) in an isolated Git
-worktree, preserving the original Site 07 results.
+The published v0.2.0 workflow (commit `f342758f663875d6ef247b65ac32c394449741d7`) was evaluated on Sites 04 and 06 in isolated Git worktrees, preserving the Site 07 pilot. All three sites belong to the same dataset collection. The QA rule set remained at version 1.0.0. Cross-site analysis version 1.1.0 aggregates profile, survey-activity and site-level records.
 
-The assessment retained the existing processing workflow
-and QA/QC rule version 1.0.0.
+| Metric | Site 04 | Site 06 | Site 07 | Combined |
+|---|---:|---:|---:|---:|
+| Survey activities | 8 | 6 | 4 | 18 |
+| Profiles | 28 | 64 | 29 | 121 |
+| Traces | 5284 | 12900 | 5491 | 23675 |
+| Amplitude samples | 2705408 | 6604800 | 2811392 | 12121600 |
+| Nominal length (m) | 105.12 | 256.72 | 109.24 | 471.08 |
+| QA check executions | 784 | 1792 | 812 | 3388 |
+| PASS | 567 | 1280 | 599 | 2446 |
+| WARNING | 77 | 192 | 68 | 337 |
+| FAIL | 0 | 0 | 0 | 0 |
+| UNKNOWN | 140 | 320 | 145 | 605 |
+| Quality-aware GIS layers | 16 | 12 | 8 | 36 |
+| Spatial features | 5312 | 12964 | 5520 | 23796 |
 
-### Comparative results
+The 36 layers are distributed across three separate GeoPackages. All 121 profiles passed the implemented provenance, structural and integration assessments. Zero FAIL outcomes do not establish overall data suitability: absolute mapping and quantitative depth remain UNKNOWN for every profile.
 
-| Metric | Site 07 | Site 04 | Combined |
+### Normalized quality indicators
+
+| Indicator | Site 04 | Site 06 | Site 07 |
 |---|---:|---:|---:|
-| Survey activities | 4 | 8 | 12 |
-| GPR profiles | 29 | 28 | 57 |
-| Traces | 5491 | 5284 | 10775 |
-| Amplitude samples | 2811392 | 2705408 | 5516800 |
-| Nominal survey length (m) | 109.24 | 105.12 | 214.36 |
-| QA/QC checks | 812 | 784 | 1596 |
-| PASS | 599 | 567 | 1166 |
-| WARNING | 68 | 77 | 145 |
-| FAIL | 0 | 0 | 0 |
-| UNKNOWN | 145 | 140 | 285 |
-| Quality-aware GIS layers | 8 | 16 | 24 |
-| Spatial features | 5520 | 5312 | 10832 |
+| Zero-coordinate transitions (%) | 77.80 | 90.71 | 63.46 |
+| Numerical-limit samples per million | 189.25 | 1169.30 | 124.14 |
+| Signal-warning profiles (%) | 75.00 | 100.00 | 34.48 |
 
-### Cross-site quality differences
+Coordinate redundancy is calculated as 100 times the sum of zero-coordinate transitions divided by the sum of within-profile transitions. Numerical-limit frequency is one million times the total limit samples divided by total amplitude samples. These weighted measures differ from unweighted averages of profile percentages. The combined values are 81.51% (19,198 of 23,554 transitions) and 708.16 per million (8,584 samples). Neither repeated coordinates nor numerical-limit values alone establish their physical causes.
 
-Signal-quality warnings affected 10 of 29 profiles
-(34.48%) at Site 07 and 21 of 28 profiles (75.00%)
-at Site 04.
+![Cross-site quality dashboard](docs/figures/cross_site/cross_site_quality_dashboard.png)
 
-Zero-displacement coordinate steps accounted for
-63.46% and 77.80% of consecutive within-profile
-coordinate transitions, respectively.
+### Exploratory statistical assessment
 
-Numerical-limit amplitude samples increased from
-349 at Site 07 to 512 at Site 04. These observations
-indicate potential saturation rather than confirmed clipping.
+The analysis reports descriptive statistics, boxplots, empirical cumulative distribution functions (ECDFs), and Spearman rank correlations. Profiles are nested within survey activities, which are nested within sites. No independent-profile assumption or confirmatory statistical inference is made.
 
-All 57 profiles passed the implemented provenance,
-structural integrity and integration assessments.
+The profile-level Spearman association between RMS amplitude and numerical-limit frequency is 0.607, 0.581 and 0.705 for Sites 04, 06 and 07 respectively (pooled: 0.781). Coordinate redundancy versus numerical-limit frequency shows differing site-level profile associations (0.230, 0.394 and -0.422). The pooled association is 0.416 at profile level and 0.453 at survey-activity level. These descriptive associations do not establish causation; pooled values can reflect between-site differences, and RMS amplitude and numerical-limit frequency are derived from the same signal.
 
-### Engineering interpretation
+![Coordinate redundancy ECDF](docs/figures/cross_site/coordinate_redundancy_ecdf.png)
 
-The results provide evidence of workflow transferability
-across two survey sites within the same dataset collection.
+![Survey activity comparison](docs/figures/cross_site/survey_activity_quality_scatter.png)
 
-The framework identified differences in signal quality
-and spatial sampling while preserving explicit uncertainty
-classifications.
+### Reproducibility and scope
 
-Absolute spatial referencing and quantitative depth
-estimation remain unverified at both sites.
+Sites 04 and 06 were processed using stages 01–08 and 12–13, with the same frozen workflow. Reflection detection, hyperbola assessment and the synthetic benchmark remain Site 07 pilot research; they were not repeated for Sites 04 and 06. Stage 14 reads the three existing project output trees; its configured paths must be adapted to the local directory layout. Run `python src/14_cross_site_quality_analysis.py` after preparing those inputs. The recorded cross-site analysis environment is Python 3.12.10, NumPy 2.5.5, pandas 3.1.1, SciPy 1.18.1, Matplotlib 3.11.2 and adjustText 1.4.0. This is not a complete dependency lock for the earlier processing stages.
 
-The assessment does not establish transferability across
-different acquisition hardware, independent field detection
-accuracy, or operational compliance with certified standards.
+The 62 software tests passed locally (13 original, 31 QA/QC, 18 cross-site). Site selection was not randomized. Transferability across acquisition hardware, field detection accuracy, absolute coordinate accuracy and calibrated depth remain unestablished. Nominal lengths are not independently verified metric distances.
+
+### Published cross-site results
+
+- [summary.csv](docs/results/cross_site/cross_site_summary.csv)
+- [activity_summary.csv](docs/results/cross_site/cross_site_activity_summary.csv)
+- [profiles.csv](docs/results/cross_site/cross_site_profiles.csv)
+- [all_checks.csv](docs/results/cross_site/cross_site_all_checks.csv)
+- [issue_register.csv](docs/results/cross_site/cross_site_issue_register.csv)
+- [qa_rule_summary.csv](docs/results/cross_site/cross_site_qa_rule_summary.csv)
+- [descriptive_statistics.csv](docs/results/cross_site/cross_site_descriptive_statistics.csv)
+- [correlations.csv](docs/results/cross_site/cross_site_correlations.csv)
+- [analysis_summary.json](docs/results/cross_site/cross_site_analysis_summary.json)
+
+### Additional figures
+
+- [coordinate redundancy boxplot](docs/figures/cross_site/coordinate_redundancy_boxplot.png)
+- [numerical limits boxplot](docs/figures/cross_site/numerical_limits_boxplot.png)
+- [numerical limits ecdf](docs/figures/cross_site/numerical_limits_ecdf.png)
+- [unique positions boxplot](docs/figures/cross_site/unique_positions_boxplot.png)
 
 ### Site 04 results
 
-- [QA/QC summary](docs/results/site04/fieldwork_qa_summary.json)
-- [GIS integration summary](docs/results/site04/gis_integration_summary.json)
-- [Quality-aware GIS summary](docs/results/site04/quality_aware_gis_summary.json)
-- [Profile-level QA results](docs/results/site04/fieldwork_qa_profile_results.csv)
-- [Issue register](docs/results/site04/fieldwork_qa_issue_register.csv)
-- [Metadata standardization](docs/results/site04/radarmap_metadata_summary.json)
+- [fieldwork_qa_summary.json](docs/results/site04/fieldwork_qa_summary.json)
+- [gis_integration_summary.json](docs/results/site04/gis_integration_summary.json)
+- [quality_aware_gis_summary.json](docs/results/site04/quality_aware_gis_summary.json)
+- [fieldwork_qa_profile_results.csv](docs/results/site04/fieldwork_qa_profile_results.csv)
+- [fieldwork_qa_issue_register.csv](docs/results/site04/fieldwork_qa_issue_register.csv)
+- [radarmap_metadata_summary.json](docs/results/site04/radarmap_metadata_summary.json)
+
+### Site 06 results
+
+- [fieldwork_qa_summary.json](docs/results/site06/fieldwork_qa_summary.json)
+- [gis_integration_summary.json](docs/results/site06/gis_integration_summary.json)
+- [quality_aware_gis_summary.json](docs/results/site06/quality_aware_gis_summary.json)
+- [fieldwork_qa_profile_results.csv](docs/results/site06/fieldwork_qa_profile_results.csv)
+- [fieldwork_qa_issue_register.csv](docs/results/site06/fieldwork_qa_issue_register.csv)
+- [radarmap_metadata_summary.json](docs/results/site06/radarmap_metadata_summary.json)
+
+Site 06 stage runtimes are recorded in [pipeline runtime](docs/results/site06/pipeline_runtime_site06.csv); these are not comparative scaling measurements.

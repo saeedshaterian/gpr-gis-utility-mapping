@@ -1,0 +1,13 @@
+source_layer,output_layer,feature_type,feature_count,geometry_type,qa_join_validated,geometry_preserved,crs_preserved
+traces_06_1,qa_traces_06_1,trace,2795,Point,True,True,True
+profiles_06_1,qa_profiles_06_1,profile,12,LineString,True,True,True
+traces_06_2,qa_traces_06_2,trace,2126,Point,True,True,True
+profiles_06_2,qa_profiles_06_2,profile,10,LineString,True,True,True
+traces_06_3,qa_traces_06_3,trace,2733,Point,True,True,True
+profiles_06_3,qa_profiles_06_3,profile,11,LineString,True,True,True
+traces_06_4,qa_traces_06_4,trace,1470,Point,True,True,True
+profiles_06_4,qa_profiles_06_4,profile,7,LineString,True,True,True
+traces_06_5,qa_traces_06_5,trace,1763,Point,True,True,True
+profiles_06_5,qa_profiles_06_5,profile,12,LineString,True,True,True
+traces_06_6,qa_traces_06_6,trace,2013,Point,True,True,True
+profiles_06_6,qa_profiles_06_6,profile,12,LineString,True,True,True

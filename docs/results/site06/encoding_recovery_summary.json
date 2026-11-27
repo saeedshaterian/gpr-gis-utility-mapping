@@ -1,0 +1,40 @@
+{
+    "profiles_analyzed": 64,
+    "coordinate_records": 12900,
+    "encodings_tested": [
+        "ascii",
+        "utf-8",
+        "latin-1",
+        "cp037",
+        "cp500"
+    ],
+    "textual_header_encoding_verified": false,
+    "absolute_crs_verified": false,
+    "encoding_ranking": [
+        {
+            "encoding": "ascii",
+            "mean_printable_ratio": 0.97,
+            "total_keyword_hits": 320
+        },
+        {
+            "encoding": "utf-8",
+            "mean_printable_ratio": 0.9699906220693967,
+            "total_keyword_hits": 320
+        },
+        {
+            "encoding": "latin-1",
+            "mean_printable_ratio": 0.9696875,
+            "total_keyword_hits": 320
+        },
+        {
+            "encoding": "cp037",
+            "mean_printable_ratio": 0.200625,
+            "total_keyword_hits": 0
+        },
+        {
+            "encoding": "cp500",
+            "mean_printable_ratio": 0.200625,
+            "total_keyword_hits": 0
+        }
+    ]
+}

@@ -1,0 +1,62 @@
+{
+    "analysis_version": "1.1.0",
+    "qa_rule_version": "1.0.0",
+    "software_environment": {
+        "python": "3.12.10",
+        "numpy": "2.5.5",
+        "pandas": "3.1.1",
+        "scipy": "1.18.1",
+        "matplotlib": "3.11.2",
+        "adjustText": "1.4.0"
+    },
+    "sites": [
+        "04",
+        "06",
+        "07"
+    ],
+    "total_sites": 3,
+    "total_profiles": 121,
+    "total_survey_activities": 18,
+    "total_traces": 23675,
+    "total_amplitude_samples": 12121600,
+    "total_nominal_length_m": 471.08,
+    "total_qa_checks": 3388,
+    "qa_checks_per_profile": 28,
+    "qa_status_counts": {
+        "PASS": 2446,
+        "WARNING": 337,
+        "FAIL": 0,
+        "UNKNOWN": 605
+    },
+    "qa_status_percentages": {
+        "PASS": 72.19598583234946,
+        "WARNING": 9.946871310507674,
+        "FAIL": 0.0,
+        "UNKNOWN": 17.857142857142858
+    },
+    "total_numerical_limit_samples": 8584,
+    "weighted_numerical_limits_per_million": 708.1573389651531,
+    "total_coordinate_transitions": 23554,
+    "total_zero_coordinate_steps": 19198,
+    "weighted_zero_coordinate_step_pct": 81.50632588944553,
+    "signal_warning_profiles": 95,
+    "absolute_mapping_pass_profiles": 0,
+    "quantitative_depth_pass_profiles": 0,
+    "limitations": [
+        "Exploratory cross-site assessment",
+        "Profiles nested within survey activities",
+        "Survey activities nested within sites",
+        "No assumption of independent profiles",
+        "No confirmatory statistical inference",
+        "Correlations do not establish causation",
+        "Numerical limits do not prove clipping",
+        "Repeated coordinates do not prove stationary acquisition",
+        "Absolute coordinate accuracy remains unverified",
+        "Native coordinate scale remains unverified",
+        "Nominal survey lengths are not independently verified metric lengths",
+        "No field utility detection accuracy established",
+        "QA warning frequencies depend on the selected rule set",
+        "Sites are not a randomized sample of survey conditions",
+        "Software environment recorded for the cross-site analysis only"
+    ]
+}

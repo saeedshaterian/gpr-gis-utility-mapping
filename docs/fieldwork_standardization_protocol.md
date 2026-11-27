@@ -1,6 +1,6 @@
 # Proposed GPR Fieldwork and Data Management Protocol
 
-**Version:** 0.2
+**Version:** 0.3
 **Status:** Research prototype — not an operationally certified standard  
 **Application:** Underground utility mapping using GPR and GIS
 
@@ -8,7 +8,7 @@
 
 This protocol proposes a reproducible workflow for acquiring, documenting, processing, assessing and managing ground-penetrating radar data for underground utility mapping.
 
-The proposed requirements are informed by an exploratory analysis of 29 real GPR profiles from four survey activities and a candidate-conditioned synthetic benchmark comprising 576 experimental cases.
+The proposed requirements are informed by a Site 07 pilot comprising 29 real GPR profiles from four survey activities and a candidate-conditioned synthetic benchmark comprising 576 experimental cases. Subsequent QA/QC and GIS workflow assessment covers 121 profiles from 18 survey activities across Sites 04, 06 and 07. The latter assessment does not extend the scope of the pilot reflection-detection benchmark.
 
 ## 2. Pre-Survey Planning
 
@@ -191,7 +191,7 @@ Each interpretation should retain a traceable relationship to the original surve
 
 Absolute geospatial delivery requires verified coordinate reference information.
 
-## 13. Pilot Study Findings
+## 13. Pilot Study Findings (Site 07)
 
 The exploratory workflow processed:
 
@@ -302,7 +302,7 @@ Data suitability is evaluated separately for:
 Passing a signal-quality assessment does not imply that the
 same data are suitable for absolute utility localization.
 
-### 17.4 Pilot implementation results
+### 17.4 Pilot implementation results (Site 07)
 
 The automated QA/QC engine executed 812 quality checks
 across 29 real GPR profiles and 5,491 traces.
@@ -320,7 +320,7 @@ structural integrity, and integration assessments.
 Absolute spatial mapping and quantitative depth estimation
 remain unverified for all profiles.
 
-### 17.5 Spatial quality information delivery
+### 17.5 Spatial quality information delivery (Site 07 pilot)
 
 Profile-level quality attributes have been integrated into
 eight GIS layers containing 5,491 trace points and 29
@@ -335,8 +335,7 @@ explicitly identified as profile-level assessment information.
 
 ### 17.6 Verification and implementation boundaries
 
-The project has successfully executed 44 automated software
-tests, including 31 tests associated with the QA/QC module.
+The project has successfully executed 62 automated software tests: 13 original tests, 31 QA/QC tests and 18 cross-site analysis tests.
 
 The GIS integration workflow includes runtime validation
 and read-back checks.
@@ -356,3 +355,38 @@ The following requirements remain open:
 - Comprehensive integration testing.
 - Quantitative field ground-truth validation.
 - Operational acceptance criteria validated with field experts.
+
+
+### 17.7 Multi-site implementation and quality reporting
+
+The frozen v0.2.0 workflow and QA rule version 1.0.0 were applied across Sites 04, 06 and 07. The cross-site analysis (version 1.1.0) covers 121 profiles, 18 survey activities, 23,675 traces and 12,121,600 amplitude samples. A total of 3,388 check executions (28 per profile) produced 2,446 PASS, 337 WARNING, zero FAIL and 605 UNKNOWN outcomes. All profiles passed the implemented provenance, structural and integration assessments. Absolute mapping and quantitative depth remain UNKNOWN for all profiles.
+
+Quality-aware GIS delivery comprises 36 layers across three separate GeoPackages, containing 23,675 trace points and 121 profile lines. Geometry and CRS attributes were preserved during quality-attribute integration; preservation does not establish spatial accuracy.
+
+| Indicator | Site 04 | Site 06 | Site 07 |
+|---|---:|---:|---:|
+| Profiles | 28 | 64 | 29 |
+| Zero-coordinate transitions (%) | 77.80 | 90.71 | 63.46 |
+| Numerical-limit samples per million | 189.25 | 1169.30 | 124.14 |
+| Signal-warning profiles (%) | 75.00 | 100.00 | 34.48 |
+
+For comparable reporting, the following requirements are proposed:
+
+- Retain site, survey-activity and profile identifiers and their hierarchical relationships.
+- Report zero-coordinate transitions relative to the number of consecutive within-profile transitions, excluding transitions between profiles.
+- Report numerical-limit samples relative to the total number of amplitude samples, preferably per million samples.
+- Report warning frequencies with explicit denominators and rule versions; distinguish check-level and profile-level frequencies.
+- Distinguish pooled weighted indicators from unweighted profile-level statistics.
+- Preserve missing calibration and referencing evidence as UNKNOWN rather than PASS.
+- Review binary and trace-header sampling interval discrepancies before quantitative time or depth interpretation.
+- Investigate repeated coordinate records using independently documented positioning update rates, encoder information and acquisition trajectories.
+- Investigate numerical-limit observations using acquisition settings and instrument evidence before classifying clipping.
+- Preserve original observations and document any correction, calibration or exclusion.
+
+### 17.8 Statistical interpretation and implementation boundaries
+
+Descriptive statistics, empirical cumulative distributions and Spearman rank associations can support engineering review of quality heterogeneity. Profiles within survey activities and activities within sites are not assumed independent. Pooled correlations must not be interpreted as causal or confirmatory evidence. The selected sites are not a randomized sample of acquisition conditions.
+
+The three-site results support exploratory workflow transferability within the same dataset collection, not transferability across different acquisition hardware or certified operational performance. Reflection detection and hyperbola assessment were not repeated on Sites 04 and 06. The E0–E4 evidence scheme remains proposed rather than automatically enforced. Operational acceptance thresholds require independent field evidence and expert review.
+
+See the [cross-site analysis summary](results/cross_site/cross_site_analysis_summary.json) and [rule-level results](results/cross_site/cross_site_qa_rule_summary.csv).

@@ -1,0 +1,21 @@
+site_id,analysis_level,variable_x,variable_y,n,spearman_rho,interpretation
+04,profile,nominal_length_m,unique_position_pct,28,0.07028361698385557,Exploratory descriptive association
+04,profile,nominal_length_m,zero_step_pct,28,-0.10354750684494385,Exploratory descriptive association
+04,profile,zero_step_pct,numerical_limits_per_million,28,0.23001237357232449,Exploratory descriptive association
+04,profile,rms_amplitude,numerical_limits_per_million,28,0.6072988568420365,Exploratory descriptive association
+06,profile,nominal_length_m,unique_position_pct,64,-0.055963912506395645,Exploratory descriptive association
+06,profile,nominal_length_m,zero_step_pct,64,-0.005152219502511729,Exploratory descriptive association
+06,profile,zero_step_pct,numerical_limits_per_million,64,0.39444101024602035,Exploratory descriptive association
+06,profile,rms_amplitude,numerical_limits_per_million,64,0.580919893006934,Exploratory descriptive association
+07,profile,nominal_length_m,unique_position_pct,29,-0.27423926968536,Exploratory descriptive association
+07,profile,nominal_length_m,zero_step_pct,29,0.25699151687495997,Exploratory descriptive association
+07,profile,zero_step_pct,numerical_limits_per_million,29,-0.4217083243074551,Exploratory descriptive association
+07,profile,rms_amplitude,numerical_limits_per_million,29,0.7051706690210062,Exploratory descriptive association
+ALL,profile,nominal_length_m,unique_position_pct,121,-0.15357958923656803,Exploratory descriptive association
+ALL,profile,nominal_length_m,zero_step_pct,121,0.12662279965357268,Exploratory descriptive association
+ALL,profile,zero_step_pct,numerical_limits_per_million,121,0.4155954241720181,Exploratory descriptive association
+ALL,profile,rms_amplitude,numerical_limits_per_million,121,0.7814915380312188,Exploratory descriptive association
+04,survey_activity,weighted_zero_step_pct,numerical_limits_per_million,8,0.5476190476190477,Exploratory descriptive association
+06,survey_activity,weighted_zero_step_pct,numerical_limits_per_million,6,0.08571428571428573,Exploratory descriptive association
+07,survey_activity,weighted_zero_step_pct,numerical_limits_per_million,4,-0.10540925533894598,Exploratory descriptive association
+ALL,survey_activity,weighted_zero_step_pct,numerical_limits_per_million,18,0.4532783257641996,Exploratory descriptive association

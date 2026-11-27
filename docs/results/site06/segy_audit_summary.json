@@ -1,0 +1,16 @@
+{
+    "discovered_files": 64,
+    "successfully_read_files": 64,
+    "failed_files": 0,
+    "expected_samples_per_trace": 512,
+    "nominal_trace_spacing_m": 0.02,
+    "nominal_time_window_ns": 50.0,
+    "antenna_frequency_mhz": 500,
+    "total_traces": 12900,
+    "total_amplitude_samples": 6604800,
+    "files_with_expected_sample_count": 64,
+    "total_nonfinite_samples": 0,
+    "files_with_nonzero_source_xy": 64,
+    "files_with_nonzero_group_xy": 0,
+    "files_with_nonzero_cdp_xy": 64
+}

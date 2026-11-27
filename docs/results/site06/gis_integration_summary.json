@@ -1,0 +1,89 @@
+{
+    "locations": 6,
+    "trace_points": 12900,
+    "profile_lines": 64,
+    "profiles_without_valid_line": 0,
+    "total_zero_steps": 11643,
+    "total_nominal_length_m": 256.72,
+    "absolute_crs_verified": false,
+    "metric_scale_verified": false,
+    "empirical_scaling_applied": false,
+    "geometry_status": "Exploratory relative geometry",
+    "coordinate_units": "Unverified native units",
+    "independent_local_origin_per_location": true,
+    "layers": [
+        {
+            "layer": "traces_06_1",
+            "expected_count": 2795,
+            "readback_count": 2795,
+            "readback_validated": true
+        },
+        {
+            "layer": "profiles_06_1",
+            "expected_count": 12,
+            "readback_count": 12,
+            "readback_validated": true
+        },
+        {
+            "layer": "traces_06_2",
+            "expected_count": 2126,
+            "readback_count": 2126,
+            "readback_validated": true
+        },
+        {
+            "layer": "profiles_06_2",
+            "expected_count": 10,
+            "readback_count": 10,
+            "readback_validated": true
+        },
+        {
+            "layer": "traces_06_3",
+            "expected_count": 2733,
+            "readback_count": 2733,
+            "readback_validated": true
+        },
+        {
+            "layer": "profiles_06_3",
+            "expected_count": 11,
+            "readback_count": 11,
+            "readback_validated": true
+        },
+        {
+            "layer": "traces_06_4",
+            "expected_count": 1470,
+            "readback_count": 1470,
+            "readback_validated": true
+        },
+        {
+            "layer": "profiles_06_4",
+            "expected_count": 7,
+            "readback_count": 7,
+            "readback_validated": true
+        },
+        {
+            "layer": "traces_06_5",
+            "expected_count": 1763,
+            "readback_count": 1763,
+            "readback_validated": true
+        },
+        {
+            "layer": "profiles_06_5",
+            "expected_count": 12,
+            "readback_count": 12,
+            "readback_validated": true
+        },
+        {
+            "layer": "traces_06_6",
+            "expected_count": 2013,
+            "readback_count": 2013,
+            "readback_validated": true
+        },
+        {
+            "layer": "profiles_06_6",
+            "expected_count": 12,
+            "readback_count": 12,
+            "readback_validated": true
+        }
+    ],
+    "geopackage": "gis/gpr_relative_survey.gpkg"
+}
